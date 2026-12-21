@@ -1,6 +1,5 @@
 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797800373.439398    9920 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+I0000 00:00:1797826278.695822     327 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
 Config of the encoder: <class 'transformers.models.deit.modeling_deit.DeiTModel'> is overwritten by shared encoder config: DeiTConfig {
   "attention_probs_dropout_prob": 0.0,
   "encoder_stride": 16,
@@ -56,15 +55,15 @@ You should probably TRAIN this model on a down-stream task to be able to use it 
   scaler = torch.cuda.amp.GradScaler()
 /content/work/train.py:58: UserWarning: Detected call of `lr_scheduler.step()` before `optimizer.step()`. In PyTorch 1.1.0 and later, you should call them in the opposite order: `optimizer.step()` before `lr_scheduler.step()`.  Failure to do this will result in PyTorch skipping the first value of the learning rate schedule. See more details at https://pytorch.org/docs/stable/optim.html#how-to-adjust-learning-rate
   torch.nn.utils.clip_grad_norm_(model.parameters(), 1.0); scaler.step(opt); scaler.update(); sched.step()
-{'epoch': 1, 'val_exact_greedy': 0.3823}
-{'epoch': 2, 'val_exact_greedy': 0.5652}
-{'epoch': 3, 'val_exact_greedy': 0.5832}
-{'epoch': 4, 'val_exact_greedy': 0.6747}
-{'epoch': 5, 'val_exact_greedy': 0.6642}
-{'epoch': 6, 'val_exact_greedy': 0.7301}
-{'epoch': 7, 'val_exact_greedy': 0.7226}
-{'epoch': 8, 'val_exact_greedy': 0.7391}
-{'epoch': 9, 'val_exact_greedy': 0.7541}
+{'epoch': 1, 'val_exact_greedy': 0.4033}
+{'epoch': 2, 'val_exact_greedy': 0.5127}
+{'epoch': 3, 'val_exact_greedy': 0.5397}
+{'epoch': 4, 'val_exact_greedy': 0.6432}
+{'epoch': 5, 'val_exact_greedy': 0.6657}
+{'epoch': 6, 'val_exact_greedy': 0.7091}
+{'epoch': 7, 'val_exact_greedy': 0.7181}
+{'epoch': 8, 'val_exact_greedy': 0.7331}
+{'epoch': 9, 'val_exact_greedy': 0.7601}
 {'epoch': 10, 'val_exact_greedy': 0.7601}
-{'epoch': 11, 'val_exact_greedy': 0.7601}
-{'epoch': 12, 'val_exact_greedy': 0.7586}
+{'epoch': 11, 'val_exact_greedy': 0.7646}
+{'epoch': 12, 'val_exact_greedy': 0.7706}

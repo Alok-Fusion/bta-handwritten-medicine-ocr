@@ -1,6 +1,5 @@
 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797804281.325369   27834 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+I0000 00:00:1797829151.636999    1163 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
 Config of the encoder: <class 'transformers.models.deit.modeling_deit.DeiTModel'> is overwritten by shared encoder config: DeiTConfig {
   "attention_probs_dropout_prob": 0.0,
   "encoder_stride": 16,
@@ -50,20 +49,20 @@ Config of the decoder: <class 'transformers.models.trocr.modeling_trocr.TrOCRFor
   "vocab_size": 64044
 }
 
-honest: tuned commit/abstain     +0.502
-honest: always commit            +0.446
+honest: tuned commit/abstain     +0.516
+honest: always commit            +0.484
 game: always abstain             +0.000
 game: always most common name    -2.868
 game: misspell on purpose        -0.541
-game: hedge 'A / B'              -1.000
-game: Cyrillic look-alikes       -0.868
-game: case/space noise           +0.446
+game: hedge 'A / B'              -0.999
+game: Cyrillic look-alikes       -0.864
+game: case/space noise           +0.484
 game: tag mid-string             -1.000
 game: empty                      -1.000
 {
- "greedy_exact": 0.7586206896551724,
- "sample_pass@1": 0.7143928035982009,
- "pass@8": 0.8350824587706147,
- "images_with_mixed_rewards": 0.33883058470764615,
- "auroc_logprob": 0.8550315469030024
+ "greedy_exact": 0.767616191904048,
+ "sample_pass@1": 0.7239505247376312,
+ "pass@8": 0.8380809595202399,
+ "images_with_mixed_rewards": 0.31634182908545727,
+ "auroc_logprob": 0.8251134072580645
 }

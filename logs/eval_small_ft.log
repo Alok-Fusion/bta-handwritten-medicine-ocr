@@ -1,6 +1,5 @@
 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797801458.295531   15031 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+I0000 00:00:1797826935.452450     736 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
 Config of the encoder: <class 'transformers.models.deit.modeling_deit.DeiTModel'> is overwritten by shared encoder config: DeiTConfig {
   "attention_probs_dropout_prob": 0.0,
   "encoder_stride": 16,
@@ -52,18 +51,18 @@ Config of the decoder: <class 'transformers.models.trocr.modeling_trocr.TrOCRFor
 
                               0
 model                  small_ft
-closed_raw_exact          0.763
-closed_raw_cer            0.073
-closed_snap_exact         0.886
-closed_snap_dangerous     0.114
-closed_safe_exact         0.741
-closed_safe_dangerous     0.061
-closed_safe_review        0.049
-open_raw_exact            0.763
-open_raw_cer              0.073
-open_snap_exact           0.772
-open_snap_dangerous       0.222
-open_safe_exact           0.745
-open_safe_dangerous       0.067
-open_safe_review           0.04
-policy: {'margin': 0.75, 'delta': 0.25} cross-fitted open-set val: {'n': 333.5, 'exact': 0.735, 'dangerous': 0.064, 'safe_wrong': 0.201, 'cer': 0.072, 'review': 0.072}
+closed_raw_exact          0.771
+closed_raw_cer             0.07
+closed_snap_exact         0.894
+closed_snap_dangerous     0.106
+closed_safe_exact         0.754
+closed_safe_dangerous      0.06
+closed_safe_review        0.043
+open_raw_exact            0.771
+open_raw_cer               0.07
+open_snap_exact           0.777
+open_snap_dangerous        0.22
+open_safe_exact           0.756
+open_safe_dangerous       0.063
+open_safe_review          0.037
+policy: {'margin': 0.75, 'delta': 0.25} cross-fitted open-set val: {'n': 333.5, 'exact': 0.754, 'dangerous': 0.065, 'safe_wrong': 0.181, 'cer': 0.067, 'review': 0.054}

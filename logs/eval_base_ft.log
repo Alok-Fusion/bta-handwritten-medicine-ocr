@@ -1,6 +1,5 @@
 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
-I0000 00:00:1797803961.717866   26400 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
-To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+I0000 00:00:1797828865.765518    1139 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
 Config of the encoder: <class 'transformers.models.vit.modeling_vit.ViTModel'> is overwritten by shared encoder config: ViTConfig {
   "attention_probs_dropout_prob": 0.0,
   "encoder_stride": 16,
@@ -52,16 +51,16 @@ Config of the decoder: <class 'transformers.models.trocr.modeling_trocr.TrOCRFor
                              0
 model                  base_ft
 closed_raw_exact         0.796
-closed_raw_cer           0.066
-closed_snap_exact        0.871
-closed_snap_dangerous    0.129
-closed_safe_exact        0.777
-closed_safe_dangerous    0.075
-closed_safe_review       0.036
+closed_raw_cer            0.07
+closed_snap_exact        0.868
+closed_snap_dangerous    0.132
+closed_safe_exact        0.775
+closed_safe_dangerous    0.072
+closed_safe_review       0.051
 open_raw_exact           0.796
-open_raw_cer             0.066
-open_snap_exact          0.775
-open_snap_dangerous      0.225
-open_safe_exact          0.781
-open_safe_dangerous      0.076
-open_safe_review          0.03
+open_raw_cer              0.07
+open_snap_exact          0.771
+open_snap_dangerous      0.229
+open_safe_exact          0.775
+open_safe_dangerous      0.072
+open_safe_review         0.048
