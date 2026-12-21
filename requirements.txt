@@ -1,0 +1,14 @@
+# inference (predict.py) — tested on Python 3.13, Colab T4 (CUDA) and CPU
+torch>=2.1
+transformers==4.46.3
+tokenizers==0.20.3
+sentencepiece==0.2.3
+protobuf==7.37.1
+rapidfuzz==4.0.1
+pandas==2.2.3
+numpy>=1.26
+pillow>=10
+gdown==5.2.2
+# training / analysis only
+torchvision>=0.16
+scikit-learn==1.6.1

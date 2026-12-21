@@ -1,0 +1,4446 @@
+Images,Text,split
+P3998.jpg,Diet,train
+P3309.jpg,Omeprazole,train
+P3384.jpg,Ceftriaxone,train
+P3629.jpg,Napa,train
+P5247.jpg,roclav,train
+P1555.jpg,Xanra,train
+P3638.jpg,Algin,train
+P2584.jpg,Roclav,train
+P2451.jpg,Arlin,train
+P3414.jpg,Mesacol,train
+P5008.jpg,cefaclav,train
+P2353.jpg,Liquid to soft,train
+P4962.jpg,onaseron,train
+P1954.jpg,Estes,train
+P2862.jpg,Calcor-D,train
+P3525.jpg,Capsule,train
+P3973.jpg,Injection,train
+P3711.jpg,Folison,train
+P4293.jpg,Syrup,train
+P4602.jpg,diet,train
+P4125.jpg,Omeprazole,train
+P3583.jpg,Flucloxacillin,train
+P3497.jpg,Emistat,train
+P4861.jpg,vasco,train
+P4503.jpg,tab,train
+P1767.jpg,Frabex,train
+P4174.jpg,Bildent,train
+P4196.jpg,Injection,train
+P3676.jpg,Napa,train
+P4899.jpg,xinc b,train
+P4919.jpg,napa,train
+P5353.jpg,monfast,train
+P1451.jpg,Sefra,train
+P3462.jpg,Tab:,train
+P5476.jpg,norium,train
+P5442.jpg,pronex,train
+P4651.jpg,meropenem,train
+P1348.jpg,Don A,train
+P2816.jpg,Fenix-V,train
+P2637.jpg,Volinac,train
+P5214.jpg,microgest,train
+P4472.jpg,ecosprin,train
+P3174.jpg,Doxicap,train
+P2229.jpg,ofran,train
+P2240.jpg,Zesup,train
+P1640.jpg,Dekalin,train
+P5172.jpg,ambrox,train
+P1152.jpg,Dexter,train
+P3466.jpg,Cap.,train
+P4944.jpg,xinc b,train
+P4235.jpg,Tablet,train
+P4658.jpg,ceevit,train
+P1958.jpg,Terbi max,train
+P3565.jpg,Ceftriaxone,train
+P3891.jpg,Ketorolac,train
+P5117.jpg,napa,train
+P4744.jpg,megaba,train
+P3773.jpg,Iracet,train
+P5142.jpg,metro,train
+P3416.jpg,Actrapid,train
+P4508.jpg,matima,train
+P3479.jpg,Emistat,train
+P2470.jpg,Frenxit,train
+P3835.jpg,Avolac,train
+P2536.jpg,Voltalin,train
+P3575.jpg,Injection,train
+P1350.jpg,Filwel,train
+P3748.jpg,Diet,train
+P3089.jpg,Naprox Plus,train
+P1529.jpg,Dexter,train
+P1291.jpg,Denixil,train
+P3161.jpg,Dexin,train
+P2188.jpg,Exium Mups,train
+P4263.jpg,Diet,train
+P4517.jpg,p/c,train
+P2492.jpg,Flugal,train
+P2963.jpg,Calcor-D,train
+P2315.jpg,Neuro-B,train
+P5553.jpg,alafix,train
+P2834.jpg,K-one,train
+P2475.jpg,Synogen,train
+P3740.jpg,Micoral gel,train
+P1800.jpg,Cildip,train
+P4133.jpg,Lindac,train
+P4684.jpg,windel plus,train
+P5467.jpg,febustat,train
+P3115.jpg,Montelukast,train
+P1163.jpg,Zymet Pro,train
+P2612.jpg,Joint Relif Plus,train
+P3385.jpg,Ketorolac,train
+P3976.jpg,Injection,train
+P4603.jpg,inj,train
+P4218.jpg,Normal,train
+P2041.jpg,Combicid,train
+P5298.jpg,emep,train
+P5577.jpg,nexe,train
+P4259.jpg,Tablet,train
+P1372.jpg,Ecoxib,train
+P1935.jpg,Delfmz,train
+P3824.jpg,Injection,train
+P2127.jpg,Plagnin,train
+P4569.jpg,protein,train
+P2305.jpg,E-gel 200Iu,train
+P4466.jpg,telcard,train
+P3034.jpg,Zesup,train
+P1446.jpg,Bisnen2.5,train
+P2718.jpg,Torax,train
+P3962.jpg,Ceftriaxone,train
+P3752.jpg,Tablet,train
+P3377.jpg,Algin,train
+P1982.jpg,Radiflex,train
+P4643.jpg,histacin,train
+P4626.jpg,inj,train
+P4027.jpg,Diet,train
+P3488.jpg,tab.,train
+P1744.jpg,prosesf,train
+P1914.jpg,Callin,train
+P3688.jpg,Nebulization,train
+P5522.jpg,torax,train
+P4890.jpg,nebulization,train
+P2604.jpg,Comprid,train
+P4356.jpg,Tablet,train
+P4921.jpg,clexane,train
+P1219.jpg,Denixil,train
+P2366.jpg,Seko Polem,train
+P5264.jpg,lactomore,train
+P5059.jpg,normanal,train
+P2918.jpg,Calcor-D,train
+P3572.jpg,Syrup,train
+P5150.jpg,motigut,train
+P2521.jpg,Reto,train
+P4124.jpg,Traxyl,train
+P1781.jpg,Dexter,train
+P1617.jpg,Relenten,train
+P3105.jpg,Biscor,train
+P2855.jpg,Triolon,train
+P2371.jpg,Nexmig 2.5,train
+P2972.jpg,Ferti-Q,train
+P3463.jpg,Nacl,train
+P1623.jpg,Aristovit,train
+P2741.jpg,Povital,train
+P4013.jpg,Voltalin,train
+P3720.jpg,Amikacin,train
+P4320.jpg,Ceevit,train
+P4949.jpg,omep,train
+P4060.jpg,Unatin,train
+P1728.jpg,Sperm Core,train
+P4810.jpg,meropen,train
+P2241.jpg,Desolon,train
+P1968.jpg,Zymef Pro,train
+P5304.jpg,afix,train
+P3198.jpg,Ceftriaxone,train
+P4641.jpg,ceevit,train
+P4186.jpg,Rolac,train
+P4681.jpg,histacin,train
+P4980.jpg,omeprazole,train
+P5170.jpg,texit,train
+P3593.jpg,Fluclox,train
+P1295.jpg,Derolon,train
+P5092.jpg,deflaxen,train
+P3742.jpg,Drop,train
+P2631.jpg,Maxpro,train
+P1338.jpg,Tab. Algin,train
+P4155.jpg,Tablet,train
+P4577.jpg,supp,train
+P4760.jpg,nalbun 2,train
+P3156.jpg,Matina,train
+P1814.jpg,Fenadin,train
+P1690.jpg,Calboral Dx,train
+P3191.jpg,Doxycap,train
+P2710.jpg,Torax,train
+P3097.jpg,Metronidazole,train
+P3532.jpg,Voltalin,train
+P2120.jpg,Todol,train
+P4905.jpg,napa,train
+P5139.jpg,rolac,train
+P4266.jpg,Cefixime,train
+P3710.jpg,Tablet,train
+P2319.jpg,Neuro-B,train
+P5347.jpg,napa,train
+P2425.jpg,Ligazid,train
+P1742.jpg,Eggcal,train
+P1699.jpg,m-lucas 10,train
+P5130.jpg,nexe,train
+P1774.jpg,xyril,train
+P4948.jpg,emistat,train
+P1277.jpg,Neuroxen,train
+P1956.jpg,Dexter,train
+P4764.jpg,vasco,train
+P3256.jpg,Tiginor,train
+P3913.jpg,Tablet,train
+P1941.jpg,Quridew,train
+P3001.jpg,Geoton,train
+P2453.jpg,Nitro-SR,train
+P2944.jpg,Desolon,train
+P1414.jpg,Alfane,train
+P3134.jpg,Omeprazole,train
+P1215.jpg,vigorex,train
+P3799.jpg,Napa,train
+P5462.jpg,voxbone,train
+P5578.jpg,nexe,train
+P1361.jpg,Xanra,train
+P5550.jpg,alafix,train
+P3782.jpg,Injection,train
+P2688.jpg,Flux,train
+P5335.jpg,nexe mups,train
+P4529.jpg,normal,train
+P5291.jpg,glinta,train
+P3037.jpg,D-cap,train
+P1474.jpg,Etorix,train
+P1883.jpg,Xinc B,train
+P4678.jpg,p/c,train
+P3155.jpg,Lindac,train
+P3389.jpg,Fimoxyclav,train
+P3719.jpg,Ceftazidime,train
+P1587.jpg,Viglimet,train
+P3169.jpg,Rolac,train
+P5356.jpg,texit,train
+P2242.jpg,Mecol,train
+P3474.jpg,Algin,train
+P3936.jpg,Injection,train
+P3242.jpg,Napa,train
+P1149.jpg,Tesfro max,train
+P2155.jpg,Tryptin,train
+P5202.jpg,flamyd,train
+P3310.jpg,Emistat,train
+P3718.jpg,Diet,train
+P2003.jpg,Nexum mups 20,train
+P2976.jpg,Zimax,train
+P1298.jpg,Tab. Naprox,train
+P3606.jpg,Napa,train
+P2007.jpg,Zovic Gold,train
+P4559.jpg,cap,train
+P4544.jpg,inj,train
+P5477.jpg,fixalrt,train
+P2946.jpg,Neuro-B,train
+P3549.jpg,Anadol,train
+P3849.jpg,Albumin,train
+P4449.jpg,Injection,train
+P1193.jpg,Monas,train
+P1567.jpg,Doxoven,train
+P3421.jpg,Diet,train
+P2291.jpg,Naprosyn Plus,train
+P3544.jpg,Diabetic,train
+P4859.jpg,nalbun-1,train
+P1150.jpg,Cildip,train
+P3779.jpg,Imipenem,train
+P3487.jpg,tab.,train
+P5435.jpg,apuldon,train
+P4072.jpg,Normal,train
+P1172.jpg,Glymfa,train
+P1523.jpg,Dexter,train
+P2419.jpg,Nexe mups,train
+P4910.jpg,windel plus,train
+P1558.jpg,Ecosprin Plus,train
+P2597.jpg,Bactrocin ointment,train
+P3911.jpg,Ace,train
+P2038.jpg,Nexum,train
+P4552.jpg,zinc b,train
+P4166.jpg,Injection,train
+P1687.jpg,Vildamet,train
+P4622.jpg,diet,train
+P5073.jpg,rivotril,train
+P3355.jpg,Voltalin,train
+P1146.jpg,Neurolin,train
+P3223.jpg,Micoral gel,train
+P2019.jpg,m-lucas,train
+P3977.jpg,Dexa,train
+P1335.jpg,Maxrin,train
+P2029.jpg,Rofip,train
+P1572.jpg,Nabumet,train
+P3631.jpg,Injection,train
+P2090.jpg,B. 50 forte,train
+P2965.jpg,Montene,train
+P2875.jpg,Dexilend,train
+P3692.jpg,Normal,train
+P1304.jpg,cap. Esprazo,train
+P1129.jpg,Lubilax 24,train
+P3839.jpg,Xinc,train
+P2551.jpg,Nexe,train
+P1442.jpg,Povifep,train
+P4426.jpg,Fexofenadine,train
+P2687.jpg,Ruchigold,train
+P1779.jpg,Zymef Pro,train
+P5507.jpg,denvar,train
+P5387.jpg,flux,train
+P2892.jpg,Othera,train
+P2753.jpg,Sindala,train
+P4833.jpg,windel plus,train
+P3540.jpg,Meropenem,train
+P2663.jpg,Loxodol,train
+P1649.jpg,Calbo-D,train
+P5238.jpg,lactomore,train
+P1243.jpg,m-lucas 10,train
+P3801.jpg,ERP,train
+P3636.jpg,Nidipine SR,train
+P1164.jpg,Arth-A Max,train
+P1410.jpg,relenten,train
+P5307.jpg,nexe mups,train
+P2116.jpg,Learxir,train
+P3520.jpg,Diet,train
+P4708.jpg,emistat,train
+P3028.jpg,Folzin-Cl,train
+P1475.jpg,Neuroxen,train
+P5478.jpg,loba-g,train
+P4951.jpg,histacin,train
+P5379.jpg,torax,train
+P2609.jpg,Oclazid,train
+P2740.jpg,Nervion,train
+P3781.jpg,Neurocet,train
+P3051.jpg,Neuro-B,train
+P4543.jpg,emistat,train
+P2468.jpg,Nervoprx,train
+P1656.jpg,Fenix-V,train
+P2211.jpg,Esprazo,train
+P2991.jpg,Calboral-D,train
+P2585.jpg,Nexe,train
+P2144.jpg,Trevox,train
+P4731.jpg,trum-3,train
+P1377.jpg,Beklo,train
+P2932.jpg,Becobion,train
+P2246.jpg,Othera,train
+P3262.jpg,Anadol,train
+P4129.jpg,Tablet,train
+P3209.jpg,Histol,train
+P1771.jpg,Fenadin,train
+P3769.jpg,Norsol,train
+P3445.jpg,Cap.,train
+P2702.jpg,Torax,train
+P4049.jpg,Brain.V,train
+P2633.jpg,Vasco,train
+P3662.jpg,Vorifast,train
+P4123.jpg,Capsule,train
+P1412.jpg,cefotil plus,train
+P5503.jpg,nexe,train
+P2411.jpg,Napa one,train
+P3026.jpg,Calboral-D,train
+P2256.jpg,Neuro-B,train
+P2725.jpg,Napa,train
+P3669.jpg,Remac,train
+P5403.jpg,nexe mups,train
+P5225.jpg,rosu,train
+P1384.jpg,Tb. Anginta,train
+P3250.jpg,Napa,train
+P2360.jpg,Lactomore,train
+P2171.jpg,Ecosprin,train
+P3634.jpg,Lasix,train
+P1857.jpg,Escilex,train
+P1176.jpg,Calboral,train
+P3555.jpg,Diet,train
+P2993.jpg,Calcor-Dx,train
+P2823.jpg,Almex tab,train
+P4101.jpg,Tablet,train
+P1804.jpg,Dexter,train
+P4231.jpg,Supp.,train
+P1324.jpg,xinc B,train
+P5556.jpg,ansef,train
+P2302.jpg,Rephaston,train
+P2276.jpg,Fenix-V,train
+P5418.jpg,lactomore,train
+P4389.jpg,Maxpro,train
+P1806.jpg,Etorix,train
+P3885.jpg,Calbo,train
+P3058.jpg,Flugal,train
+P5502.jpg,finix,train
+P1407.jpg,Tab. Neobean,train
+P5541.jpg,omidon,train
+P2876.jpg,Ofran,train
+P5567.jpg,alafix,train
+P4965.jpg,histal,train
+P2500.jpg,Clavutil,train
+P1860.jpg,Calboral,train
+P2273.jpg,Motigut,train
+P4717.jpg,diet,train
+P5022.jpg,tryptin,train
+P3344.jpg,Ambrox,train
+P5563.jpg,ponsal,train
+P4787.jpg,xinc,train
+P2233.jpg,Calcor-D,train
+P2781.jpg,Deromax estam,train
+P4883.jpg,nalbun 2,train
+P4601.jpg,protein,train
+P4247.jpg,Fexofast,train
+P3809.jpg,Syrup,train
+P3517.jpg,Injection,train
+P4961.jpg,maxpro,train
+P4493.jpg,inj,train
+P4858.jpg,cosec,train
+P2846.jpg,Actrapid,train
+P2719.jpg,Voltalin,train
+P2452.jpg,Ecosprin,train
+P2148.jpg,Reserux-SR,train
+P3430.jpg,Diet,train
+P5479.jpg,nexe mups,train
+P2423.jpg,Gavisus,train
+P2547.jpg,Calboral,train
+P1789.jpg,Hexinor,train
+P4252.jpg,Tablet,train
+P3236.jpg,Fexofenadine,train
+P2143.jpg,Febustat,train
+P3278.jpg,Cotnim,train
+P2909.jpg,Neuro-B,train
+P4907.jpg,xinc b,train
+P2567.jpg,Dexnaof,train
+P5281.jpg,nexe mups,train
+P1366.jpg,Tab. Neuro-B,train
+P1387.jpg,Esotid,train
+P1183.jpg,Nexum,train
+P3666.jpg,Fexo,train
+P2610.jpg,Biocal-Dx,train
+P3335.jpg,Ceftriaxone,train
+P3523.jpg,Capsule,train
+P2350.jpg,X-ray,train
+P3375.jpg,Emistat,train
+P2744.jpg,Napronex,train
+P5221.jpg,oricef,train
+P4732.jpg,kacin,train
+P1223.jpg,Faropen,train
+P2549.jpg,Medi Plus,train
+P1630.jpg,Indever,train
+P4319.jpg,Tablet,train
+P5516.jpg,calboral,train
+P2639.jpg,Ceevit,train
+P1991.jpg,Rohuf,train
+P2034.jpg,Neuroxen,train
+P4239.jpg,Capsule,train
+P3094.jpg,Neuro-B,train
+P1479.jpg,Nabumet,train
+P4568.jpg,diet,train
+P1420.jpg,Vonocab,train
+P2129.jpg,Telmivas,train
+P2681.jpg,Apeclo,train
+P4209.jpg,Normal,train
+P3792.jpg,Injection,train
+P1885.jpg,Pama Serg,train
+P4798.jpg,ceevit,train
+P3905.jpg,Diet,train
+P4208.jpg,Diet,train
+P4376.jpg,Flamex,train
+P4929.jpg,bactrocin,train
+P4840.jpg,emistat,train
+P2974.jpg,E-gel,train
+P4583.jpg,histacin,train
+P3505.jpg,Meropenem,train
+P5314.jpg,nexe,train
+P1228.jpg,Montene,train
+P4586.jpg,tab,train
+P5051.jpg,alafix,train
+P1178.jpg,Algin,train
+P1196.jpg,Clacef,train
+P4790.jpg,supp,train
+P1489.jpg,Neuroxen,train
+P3229.jpg,Cetaclav,train
+P1909.jpg,Glicid,train
+P3954.jpg,Omeprazole,train
+P5513.jpg,clonapex,train
+P4249.jpg,Tablet,train
+P2532.jpg,Frulac,train
+P5521.jpg,nexe,train
+P2355.jpg,Flucloxin,train
+P3044.jpg,Calcor-Dx,train
+P2338.jpg,Calboral D,train
+P2879.jpg,Neuro-B,train
+P4032.jpg,Cosec,train
+P2036.jpg,Don A,train
+P1245.jpg,Denixil,train
+P4896.jpg,omep,train
+P4728.jpg,supp,train
+P4053.jpg,Flamex,train
+P3892.jpg,Tablet,train
+P3810.jpg,Morphin,train
+P1564.jpg,Biscor 5,train
+P2788.jpg,Remmo,train
+P3210.jpg,Voltalin,train
+P3890.jpg,Cefaclav,train
+P3349.jpg,Rolac,train
+P2587.jpg,Esmax,train
+P1445.jpg,Cildip,train
+P5079.jpg,alcet,train
+P2386.jpg,Tevox 500,train
+P2830.jpg,Conit XR,train
+P3755.jpg,Tablet,train
+P3542.jpg,Omeprazole,train
+P2132.jpg,B126,train
+P4687.jpg,voltalin,train
+P4041.jpg,Pantonix,train
+P4286.jpg,Ketorolac,train
+P2996.jpg,Barbit,train
+P1123.jpg,Paloxi,train
+P2058.jpg,Napro A Plus,train
+P1561.jpg,Lopiren,train
+P4629.jpg,solupred,train
+P3050.jpg,Esprazo,train
+P5402.jpg,phylopen,train
+P5254.jpg,xinc b,train
+P2554.jpg,Optimox E/oint,train
+P3104.jpg,Telecordip plus,train
+P5042.jpg,nexe,train
+P3239.jpg,Omep,train
+P5074.jpg,denvar,train
+P4594.jpg,xinc b,train
+P1315.jpg,Tab. Neuro,train
+P4383.jpg,Tablet,train
+P3286.jpg,Omeprazole,train
+P4624.jpg,inj,train
+P3621.jpg,Iracet,train
+P2340.jpg,Calcor-D,train
+P2257.jpg,Gestrenol,train
+P2684.jpg,Povital,train
+P3103.jpg,Linatin,train
+P1343.jpg,Algin,train
+P4207.jpg,Fexofenadine,train
+P2387.jpg,Bilau 20,train
+P1696.jpg,Tab. Maxiwa,train
+P2566.jpg,Avloclav,train
+P3018.jpg,Algin,train
+P1539.jpg,Pli 50,train
+P3400.jpg,Omeprazole,train
+P2231.jpg,Amitip,train
+P1378.jpg,Neuroxen,train
+P1416.jpg,Alfane,train
+P3346.jpg,Ceftriaxone,train
+P5437.jpg,lactomore,train
+P4755.jpg,5% dns,train
+P3735.jpg,Nasal,train
+P2335.jpg,Naprox,train
+P4837.jpg,Cefuroxime,train
+P1836.jpg,Biscor 5,train
+P2853.jpg,Tyclav,train
+P2826.jpg,Cef-3,train
+P3230.jpg,Ketorolac,train
+P4261.jpg,Nasal,train
+P1571.jpg,Nexemig,train
+P2915.jpg,Calcor-D,train
+P3185.jpg,Emep,train
+P2084.jpg,Escilex 5,train
+P3709.jpg,Ursocol,train
+P1778.jpg,Nexum,train
+P3858.jpg,Meropenem,train
+P2860.jpg,Naprox,train
+P3322.jpg,Ceftriaxone,train
+P5413.jpg,phylopen,train
+P1532.jpg,Tryptin Plus,train
+P2640.jpg,Napa One,train
+P2935.jpg,Calboral-D,train
+P4442.jpg,Omeprazole,train
+P2758.jpg,Sergel,train
+P5534.jpg,ratinol,train
+P4548.jpg,inj,train
+P4886.jpg,histacin,train
+P1552.jpg,Emjard,train
+P5198.jpg,flacol,train
+P4234.jpg,Normal,train
+P3401.jpg,Emistat,train
+P2303.jpg,Ferti-Q,train
+P4834.jpg,budicort,train
+P3512.jpg,Fimoxyclav,train
+P1222.jpg,neclufe,train
+P3831.jpg,Napa,train
+P3470.jpg,Omeprazole,train
+P4852.jpg,emistat,train
+P3562.jpg,Omeprazole,train
+P4738.jpg,histal,train
+P3756.jpg,Algin,train
+P2872.jpg,Arlin,train
+P5332.jpg,monfast,train
+P5303.jpg,maxdol,train
+P4402.jpg,Voltalin,train
+P4739.jpg,cabretol cr,train
+P4520.jpg,flamex,train
+P5118.jpg,nexe,train
+P2191.jpg,Rolac,train
+P3354.jpg,Monas,train
+P1943.jpg,Rivotril,train
+P2783.jpg,Tofen,train
+P5235.jpg,lanso max,train
+P1940.jpg,Norium 5,train
+P4659.jpg,xinc b,train
+P1502.jpg,Amino Plus,train
+P3041.jpg,Lecor,train
+P3920.jpg,Histacin,train
+P4431.jpg,Bislol,train
+P3311.jpg,Pethidine,train
+P2870.jpg,Algin,train
+P1990.jpg,Neuroxen,train
+P3069.jpg,Neuro-B,train
+P5412.jpg,cefaclav,train
+P1676.jpg,Nexum Mups,train
+P2286.jpg,Microgest,train
+P2341.jpg,Fenix-V,train
+P2806.jpg,Fixgut,train
+P3314.jpg,Napa,train
+P2877.jpg,Aristovit,train
+P3291.jpg,Metronidazole,train
+P5016.jpg,apeclo sr,train
+P1872.jpg,Ansilou,train
+P2868.jpg,Calcor-D,train
+P1992.jpg,Ecosprin,train
+P1876.jpg,Dexter,train
+P4754.jpg,budicort,train
+P3382.jpg,Actrapid,train
+P4723.jpg,omep,train
+P2621.jpg,Rivotril,train
+P1853.jpg,Bextwfiluy,train
+P3302.jpg,Voltalin,train
+P5209.jpg,nalbun 2,train
+P2720.jpg,Furocef,train
+P3876.jpg,Napa,train
+P2237.jpg,Esprazo,train
+P4464.jpg,tab,train
+P1467.jpg,Deflacort,train
+P4292.jpg,Tofen,train
+P4307.jpg,Cortan,train
+P5287.jpg,progut,train
+P1701.jpg,Allcaron,train
+P5110.jpg,diaryl,train
+P3991.jpg,Normal,train
+P3124.jpg,Paracetamol,train
+P3330.jpg,Omeprazole,train
+P3632.jpg,Ceftriaxone,train
+P1299.jpg,Tab.Neuro,train
+P4999.jpg,amdocal,train
+P2522.jpg,Rezco,train
+P3327.jpg,Ceftriaxone,train
+P2901.jpg,Zimax,train
+P1727.jpg,Dexter,train
+P4693.jpg,napa,train
+P1144.jpg,Rosuva,train
+P1782.jpg,Denixil,train
+P4401.jpg,SUP-,train
+P4730.jpg,5% dns,train
+P1294.jpg,Calboral,train
+P4839.jpg,nalbun-1,train
+P1452.jpg,vigorex 50,train
+P1463.jpg,Nexum,train
+P3151.jpg,Maxima,train
+P2215.jpg,Microgest,train
+P1601.jpg,Neurolin CR,train
+P1851.jpg,Pama Serg,train
+P4137.jpg,Tablet,train
+P2102.jpg,Reelife,train
+P2445.jpg,Lacto,train
+P4927.jpg,budicort,train
+P2598.jpg,Actilac,train
+P2429.jpg,Pantonix,train
+P5551.jpg,texit,train
+P4639.jpg,ceevit,train
+P3522.jpg,Meropen,train
+P4823.jpg,meropen,train
+P5161.jpg,lactomore,train
+P2871.jpg,Neuro-B,train
+P4533.jpg,tab,train
+P4244.jpg,Voltalin,train
+P4224.jpg,Fuclav,train
+P4410.jpg,Injection,train
+P3667.jpg,Tablet,train
+P2408.jpg,Clavutil,train
+P5261.jpg,toradolin,train
+P4246.jpg,Normal,train
+P3387.jpg,Emistat,train
+P1187.jpg,Dexter,train
+P2559.jpg,Roxadex,train
+P1342.jpg,Menoral,train
+P4537.jpg,o2 inhalation,train
+P2669.jpg,Duracef,train
+P5243.jpg,supp,train
+P3484.jpg,Emistat,train
+P1208.jpg,Escilex,train
+P3227.jpg,Fixcef,train
+P5070.jpg,alcet,train
+P4572.jpg,inj,train
+P2581.jpg,Esmax,train
+P3324.jpg,Omeprazole,train
+P4424.jpg,Fluclox,train
+P3904.jpg,Normal,train
+P5152.jpg,k2cal,train
+P3797.jpg,Napa,train
+P2270.jpg,X-ray C/S,train
+P1518.jpg,Etorix,train
+P5459.jpg,voltalin,train
+P2557.jpg,Kibac,train
+P3443.jpg,Omep,train
+P3813.jpg,Cotrim,train
+P4775.jpg,optimox,train
+P2223.jpg,lecor,train
+P4331.jpg,Glarine,train
+P2480.jpg,Bilfast,train
+P3205.jpg,Fuclav,train
+P2105.jpg,Ubi Core,train
+P1404.jpg,Tab.  NEXUM,train
+P2428.jpg,Ceevit,train
+P2024.jpg,Profrauof,train
+P4301.jpg,Alcet,train
+P4862.jpg,xinc b,train
+P4318.jpg,Capsule,train
+P1736.jpg,Seruh Mups,train
+P4135.jpg,Napa,train
+P2778.jpg,Napa Extra,train
+P3160.jpg,Maxima,train
+P1544.jpg,Rosu 10,train
+P4759.jpg,emistat,train
+P4112.jpg,Monas,train
+P4172.jpg,Injection,train
+P1964.jpg,Radiflex Plus,train
+P1622.jpg,Dexter 60,train
+P4484.jpg,omep,train
+P2746.jpg,Vonocab,train
+P1671.jpg,Denixil,train
+P1679.jpg,zerup,train
+P5262.jpg,omidon,train
+P4113.jpg,Tablet,train
+P1339.jpg,replastw,train
+P3886.jpg,Omep,train
+P3030.jpg,Nexum Mups,train
+P2265.jpg,Nexum,train
+P1330.jpg,Calboral Dx,train
+P3653.jpg,Diet,train
+P3150.jpg,Cefixim,train
+P5525.jpg,lactomore,train
+P1672.jpg,Zollium,train
+P3592.jpg,Syrup,train
+P3875.jpg,Tablet,train
+P2074.jpg,Algin,train
+P2745.jpg,Xyflo,train
+P4443.jpg,Thyrox,train
+P1654.jpg,Acliz Plus,train
+P4998.jpg,napa,train
+P3713.jpg,Hydronix,train
+P3664.jpg,Remac,train
+P2905.jpg,Folzin-Cl,train
+P3897.jpg,Capsule,train
+P1763.jpg,coxe,train
+P5518.jpg,liquid,train
+P4952.jpg,xinc,train
+P1116.jpg,Dexter,train
+P3927.jpg,Rolac,train
+P5494.jpg,nexe mups,train
+P3929.jpg,Fexo,train
+P4709.jpg,omeprazole,train
+P2564.jpg,Fylox,train
+P1368.jpg,Tab. Amitip 10,train
+P5369.jpg,etorix,train
+P3392.jpg,Levothyroxine,train
+P4735.jpg,renova,train
+P5177.jpg,axon,train
+P5137.jpg,nexe,train
+P5158.jpg,fixgut,train
+P5460.jpg,clavutil,train
+P4558.jpg,sodibar,train
+P3584.jpg,Emistat,train
+P3564.jpg,Injection,train
+P4429.jpg,Thyrox,train
+P3970.jpg,Tablet,train
+P4915.jpg,ceftazidime,train
+P4922.jpg,ceevit,train
+P1399.jpg,Tab. Nexum,train
+P2078.jpg,Denixil,train
+P4683.jpg,zif-ci,train
+P2878.jpg,Amitip,train
+P5124.jpg,ceevit,train
+P5305.jpg,ceevit,train
+P5044.jpg,nexe,train
+P4195.jpg,Aropen,train
+P5540.jpg,exium,train
+P5324.jpg,purisal,train
+P5457.jpg,lactomore,train
+P5230.jpg,diet,train
+P1276.jpg,Tomdolin,train
+P3412.jpg,Ascoson,train
+P2111.jpg,Novotrif,train
+P2643.jpg,Ceevit,train
+P2694.jpg,Calboral Dx,train
+P2739.jpg,Utromeg,train
+P2107.jpg,Toradolin,train
+P3163.jpg,Minnate,train
+P4917.jpg,emistat,train
+P3243.jpg,Paloxi,train
+P2796.jpg,Nexe,train
+P3036.jpg,Desolon,train
+P4284.jpg,Cefaclav,train
+P2939.jpg,Algin,train
+P2884.jpg,Calboral-D,train
+P4185.jpg,Triject,train
+P2525.jpg,Purisal,train
+P5109.jpg,tajenta,train
+P1824.jpg,Telfro max,train
+P2837.jpg,Seclo,train
+P1768.jpg,Syp xyril,train
+P4448.jpg,Injection,train
+P3475.jpg,Inj,train
+P2055.jpg,Escilex,train
+P4040.jpg,Tablet,train
+P3365.jpg,Anadol,train
+P4062.jpg,Tablet,train
+P1367.jpg,Tab. Calboral-Dx,train
+P3371.jpg,Ceftriaxone,train
+P2049.jpg,Dexter,train
+P5474.jpg,moxibac,train
+P2312.jpg,Priten,train
+P1389.jpg,Tab. Rupa,train
+P1793.jpg,Nufw,train
+P3317.jpg,Metronidazole,train
+P2881.jpg,Norestin,train
+P5294.jpg,filmet,train
+P3003.jpg,D-Rise,train
+P4920.jpg,solupred,train
+P3510.jpg,Napa,train
+P1772.jpg,Cyclorox,train
+P1665.jpg,Filoter,train
+P3817.jpg,Napa,train
+P4815.jpg,xinc,train
+P4073.jpg,Tablet,train
+P1380.jpg,mirata,train
+P2613.jpg,Festam gel,train
+P3611.jpg,Napa,train
+P2053.jpg,Pro Gio,train
+P1735.jpg,DINOVO,train
+P2149.jpg,Pronex,train
+P2723.jpg,Napa,train
+P2279.jpg,Algin,train
+P1340.jpg,cap. Maxpro,train
+P4926.jpg,windel plus,train
+P1607.jpg,Itralul SB,train
+P4844.jpg,xinc b,train
+P3006.jpg,Xinc-B,train
+P1379.jpg,Combicid,train
+P4638.jpg,napa,train
+P1507.jpg,Neurolin,train
+P1972.jpg,Dexter,train
+P4254.jpg,Fexo,train
+P5242.jpg,milam,train
+P5028.jpg,mucolyt,train
+P2607.jpg,Merincal-D,train
+P4609.jpg,inj,train
+P4822.jpg,libott,train
+P1675.jpg,Calcor-D,train
+P2362.jpg,Voltalin,train
+P2969.jpg,Amilin,train
+P3708.jpg,Tablet,train
+P4576.jpg,voltalin,train
+P5094.jpg,vonocab,train
+P4938.jpg,nexpro,train
+P2222.jpg,Flugal,train
+P4676.jpg,vancomycin,train
+P3645.jpg,Injection,train
+P2450.jpg,Fixgut,train
+P2858.jpg,Derolon,train
+P1629.jpg,Naprox,train
+P1124.jpg,Domin,train
+P4835.jpg,clindacin,train
+P4647.jpg,high,train
+P3738.jpg,Histacin,train
+P3665.jpg,Napa,train
+P4912.jpg,ointment,train
+P2580.jpg,Texit,train
+P2730.jpg,Nexe,train
+P1499.jpg,Tnplwpln,train
+P4511.jpg,supp,train
+P4783.jpg,clindacin,train
+P1802.jpg,Bisoren,train
+P1897.jpg,m-lucas 10,train
+P5160.jpg,ceevit,train
+P2137.jpg,mecol,train
+P4575.jpg,emistat,train
+P3341.jpg,Omeprazole,train
+P4462.jpg,Metro,train
+P1185.jpg,Toramex,train
+P4805.jpg,xinc b,train
+P4850.jpg,omep,train
+P5417.jpg,ceevit,train
+P3351.jpg,Emistat,train
+P1803.jpg,Vildamet,train
+P5046.jpg,xinc b,train
+P3233.jpg,Voltalin Supp.,train
+P1905.jpg,Secrin,train
+P4756.jpg,trum-3,train
+P1751.jpg,Gerfon,train
+P4035.jpg,Napa,train
+P3009.jpg,Neuro-B,train
+P3189.jpg,Aropen,train
+P4199.jpg,Alcet,train
+P4215.jpg,Fexo,train
+P2009.jpg,xinc B,train
+P2218.jpg,Esprazo,train
+P1503.jpg,Calboral Dx,train
+P2921.jpg,Algin,train
+P4766.jpg,histal,train
+P3136.jpg,Bislol,train
+P4084.jpg,Diet,train
+P1151.jpg,Rosuva,train
+P4648.jpg,protein,train
+P3946.jpg,Omep,train
+P4618.jpg,histacin,train
+P1733.jpg,E-vit,train
+P1693.jpg,cefotil,train
+P3537.jpg,Emistat,train
+P1464.jpg,Escilex,train
+P5203.jpg,lactomore,train
+P5078.jpg,top,train
+P3626.jpg,Napa,train
+P4817.jpg,emistat,train
+P5087.jpg,fimix,train
+P4957.jpg,napa,train
+P2708.jpg,Gestin,train
+P3442.jpg,Cap.,train
+P2911.jpg,Novelon Lite,train
+P2262.jpg,Montene,train
+P4600.jpg,diet,train
+P2667.jpg,Motigut,train
+P3251.jpg,Omeprazole,train
+P3784.jpg,Syrup,train
+P1966.jpg,Neurolin,train
+P4182.jpg,Ansulin R,train
+P2850.jpg,Algin,train
+P2647.jpg,Flubex,train
+P2091.jpg,Ceevit,train
+P1650.jpg,Esprazo,train
+P1297.jpg,Cap. Esprazo,train
+P1543.jpg,Bisoren 5,train
+P3146.jpg,Napa,train
+P5065.jpg,abicon max,train
+P3967.jpg,Injection,train
+P2507.jpg,Aristovit,train
+P1695.jpg,Tab. Galoa,train
+P4154.jpg,Capsule,train
+P1409.jpg,Reefcal-Dx,train
+P4892.jpg,nalbun 2,train
+P2950.jpg,Calboral D,train
+P4327.jpg,Tablet,train
+P5220.jpg,clonapex,train
+P3296.jpg,Meropenem,train
+P4306.jpg,Diet,train
+P3195.jpg,Alcet,train
+P4288.jpg,Sergel,train
+P2852.jpg,Emistat,train
+P4020.jpg,Tablet,train
+P3425.jpg,Omeprazole,train
+P1504.jpg,Renova XR,train
+P4891.jpg,voltalin,train
+P1491.jpg,Paloxi,train
+P3478.jpg,Omeprazole,train
+P3407.jpg,Omeprazole,train
+P5381.jpg,ceevit,train
+P4541.jpg,omeprazole,train
+P2232.jpg,Neuro-B,train
+P3456.jpg,Cap.,train
+P2947.jpg,Calboral D,train
+P4264.jpg,Diabetic,train
+P2801.jpg,Flux,train
+P1262.jpg,Devixil,train
+P5211.jpg,roxadex,train
+P1613.jpg,Cap. ESONEX,train
+P3437.jpg,Napa,train
+P1319.jpg,Tab. Algin,train
+P5375.jpg,flux,train
+P5445.jpg,ratinol,train
+P2298.jpg,Nexum,train
+P2354.jpg,Axim CV,train
+P4863.jpg,histal,train
+P2552.jpg,Hot Compression,train
+P5454.jpg,omidon,train
+P3084.jpg,Naprox,train
+P5060.jpg,nexe,train
+P4145.jpg,Diet,train
+P1316.jpg,Tab. Gestrenol,train
+P2686.jpg,Kinate,train
+P4596.jpg,abasaglar,train
+P2000.jpg,Napa extra,train
+P4085.jpg,Diet,train
+P5122.jpg,torax,train
+P3507.jpg,Meropenem,train
+P1965.jpg,Neuroxen,train
+P3570.jpg,Injection,train
+P1704.jpg,Delfxz,train
+P4776.jpg,albutein,train
+P2772.jpg,Indo,train
+P3494.jpg,Voltalin,train
+P5429.jpg,clonapex,train
+P2031.jpg,Escilex,train
+P1755.jpg,Nufw,train
+P5299.jpg,torax,train
+P2861.jpg,Neuro-B,train
+P1283.jpg,Gaviflux,train
+P3651.jpg,Cotrim,train
+P5489.jpg,algin,train
+P5041.jpg,napa,train
+P4245.jpg,Diet,train
+P1741.jpg,Revocit,train
+P4358.jpg,Tablet,train
+P2561.jpg,Vergon,train
+P2051.jpg,Rafiflo 8,train
+P5564.jpg,monfast,train
+P1669.jpg,Bisoren,train
+P3055.jpg,MaxPro,train
+P4846.jpg,high,train
+P2696.jpg,Flux,train
+P2722.jpg,Filmet,train
+P2912.jpg,Esprazo,train
+P3642.jpg,Nifin SR,train
+P3047.jpg,Lerozol,train
+P5088.jpg,telmacal,train
+P3680.jpg,Diet,train
+P1734.jpg,Vigorex,train
+P2466.jpg,Tryptin,train
+P4971.jpg,omeprazole,train
+P1764.jpg,tyclav,train
+P2056.jpg,clacef,train
+P3503.jpg,Omeprazole,train
+P4588.jpg,omeprazole,train
+P1866.jpg,Neuroxen,train
+P1761.jpg,Filmet,train
+P2849.jpg,Remmo,train
+P3931.jpg,Voltalin,train
+P4630.jpg,inj,train
+P3898.jpg,Tablet,train
+P3596.jpg,Meropenem,train
+P3502.jpg,Inj.,train
+P2224.jpg,Fentizol,train
+P3481.jpg,Inj.,train
+P1168.jpg,Nufvw,train
+P4055.jpg,Diabetic,train
+P3157.jpg,Napa,train
+P2047.jpg,Don A,train
+P4887.jpg,xinc b,train
+P1668.jpg,Calnor,train
+P4050.jpg,Brain.V,train
+P1880.jpg,Dexter,train
+P3123.jpg,Bizoran,train
+P4000.jpg,Injection,train
+P4283.jpg,Tablet,train
+P3253.jpg,Anadol,train
+P5377.jpg,filmet,train
+P2773.jpg,Nexe,train
+P3925.jpg,Voltalin,train
+P3983.jpg,Ceftriaxone,train
+P3654.jpg,Cefuroxime,train
+P3969.jpg,Alcet,train
+P3702.jpg,Tablet,train
+P3148.jpg,Napa,train
+P1961.jpg,Phauolid Soaf,train
+P4842.jpg,histal,train
+P5317.jpg,moxigram,train
+P4081.jpg,Tablet,train
+P5344.jpg,gavilac,train
+P3056.jpg,Neuro-B,train
+P4515.jpg,cap,train
+P2712.jpg,Xamic,train
+P4923.jpg,xinc b,train
+P2197.jpg,Dexter,train
+P5410.jpg,voltalin,train
+P2413.jpg,Ascobex,train
+P3553.jpg,Emistat,train
+P4087.jpg,Diet,train
+P5361.jpg,flux,train
+P4454.jpg,Sedil,train
+P4797.jpg,napa,train
+P5027.jpg,t-mahon,train
+P2456.jpg,Montelukast,train
+P2873.jpg,Torax,train
+P4875.jpg,atlin,train
+P3832.jpg,Syrup,train
+P3874.jpg,Ansulin,train
+P2782.jpg,Texit,train
+P4300.jpg,Omep,train
+P4657.jpg,omeprazole,train
+P3315.jpg,Voltalin,train
+P3215.jpg,Rolac,train
+P3361.jpg,Omidon,train
+P3061.jpg,Calcor-D,train
+P2503.jpg,Nexe,train
+P4933.jpg,o2 inhalation,train
+P3415.jpg,Algin,train
+P4012.jpg,Xinc B,train
+P4459.jpg,Diet,train
+P2859.jpg,Esprazo,train
+P1993.jpg,Dexter 60,train
+P2052.jpg,ucof,train
+P4991.jpg,xinc b,train
+P2123.jpg,FONA,train
+P2467.jpg,Trevox,train
+P4796.jpg,omep,train
+P2226.jpg,Neuro-B,train
+P2259.jpg,Nexum,train
+P3603.jpg,Omeprazole,train
+P3300.jpg,Monas,train
+P1331.jpg,Proindof,train
+P4551.jpg,tab,train
+P3963.jpg,Tablet,train
+P1179.jpg,Etorix,train
+P2339.jpg,Amitip,train
+P3648.jpg,Nifin SR,train
+P4667.jpg,supp,train
+P3289.jpg,Rolac,train
+P5519.jpg,axon,train
+P4326.jpg,Fexo,train
+P1889.jpg,Cefotil Plus,train
+P3685.jpg,Diet,train
+P5533.jpg,lactomore,train
+P2205.jpg,Neuro-B,train
+P3420.jpg,Diabetic,train
+P3453.jpg,Voltalin,train
+P3218.jpg,Fexo,train
+P2883.jpg,Neuro-B,train
+P2668.jpg,Xamic,train
+P3617.jpg,V-plex,train
+P2373.jpg,Nexe mups,train
+P3643.jpg,Tablet,train
+P1705.jpg,xyril,train
+P5398.jpg,esmax,train
+P4452.jpg,Rupadin,train
+P2925.jpg,Gestrenol,train
+P2066.jpg,Nabumet,train
+P2207.jpg,Gerlon,train
+P1308.jpg,Tab. Amitip,train
+P2067.jpg,Arth A max,train
+P4436.jpg,Ceftriaxone,train
+P4374.jpg,Tablet,train
+P4878.jpg,ceevit,train
+P5482.jpg,normens,train
+P3729.jpg,Emistat,train
+P4340.jpg,Diabetic,train
+P2897.jpg,Calcor-D,train
+P3590.jpg,Injection,train
+P1347.jpg,Etorix,train
+P3761.jpg,CBC,train
+P1657.jpg,Calcor-D,train
+P3409.jpg,Actrapid,train
+P5034.jpg,emi-xit,train
+P2534.jpg,Clonapex,train
+P3796.jpg,Injection,train
+P4512.jpg,napa,train
+P1821.jpg,Nufw,train
+P2251.jpg,Calcor-D,train
+P3127.jpg,Monas,train
+P3360.jpg,Napa,train
+P3454.jpg,Tab:,train
+P2890.jpg,Neuro-B,train
+P2910.jpg,Allyglot,train
+P1709.jpg,Aximcy,train
+P4026.jpg,Levofloxacin,train
+P2530.jpg,Napa one,train
+P4634.jpg,nalbun 2,train
+P3633.jpg,Injection,train
+P3993.jpg,Flux,train
+P2164.jpg,clavutil,train
+P1329.jpg,Actrapid,train
+P3548.jpg,Omeprazole,train
+P1688.jpg,Empofi,train
+P1434.jpg,Calboral,train
+P1724.jpg,Rivyox,train
+P1354.jpg,Actrapid,train
+P4500.jpg,gaba p,train
+P2057.jpg,m-lucas,train
+P5395.jpg,voltalin,train
+P5055.jpg,esmax,train
+P2163.jpg,Synogen,train
+P1232.jpg,Movafllfj,train
+P5432.jpg,fluclox,train
+P2216.jpg,Esprazo,train
+P4471.jpg,tab,train
+P2886.jpg,Desolon,train
+P1351.jpg,Greenox,train
+P3029.jpg,Don-A,train
+P5450.jpg,turboclav,train
+P5558.jpg,lytex,train
+P1594.jpg,Tendonil,train
+P5405.jpg,fixgut,train
+P5181.jpg,fixgut,train
+P3860.jpg,Syrup,train
+P4240.jpg,Omeprazole,train
+P2254.jpg,Calcor-D,train
+P3154.jpg,Fenadin,train
+P2992.jpg,Fenix-V,train
+P3120.jpg,Monas,train
+P4362.jpg,Rolac,train
+P3788.jpg,Nasal,train
+P3921.jpg,Ceftriaxone,train
+P5081.jpg,sckoria,train
+P1482.jpg,Salost,train
+P1256.jpg,Nutrifil Gold,train
+P2261.jpg,Algin,train
+P3597.jpg,Iracet,train
+P2278.jpg,Ceevit,train
+P4210.jpg,Tablet,train
+P3777.jpg,Micoral gel,train
+P4119.jpg,Diet,train
+P2962.jpg,Neuro-B,train
+P2180.jpg,Barmax,train
+P5159.jpg,alix,train
+P1141.jpg,Denixil,train
+P3492.jpg,Anadol,train
+P2784.jpg,Napa,train
+P3199.jpg,Fexofenadine,train
+P3760.jpg,Syrup,train
+P1819.jpg,m-lucas,train
+P3362.jpg,Omeprazole,train
+P5019.jpg,dulox,train
+P1541.jpg,m-lucas 10,train
+P3580.jpg,Ceftriaxone,train
+P3887.jpg,Histal,train
+P1582.jpg,Maxrin,train
+P2194.jpg,Estes,train
+P1207.jpg,Dexter,train
+P4393.jpg,Pair,train
+P3244.jpg,Ansulin R,train
+P4623.jpg,5% dns,train
+P5104.jpg,nexe,train
+P1403.jpg,Tab. ANADOL,train
+P4490.jpg,diabetic,train
+P4733.jpg,solupred,train
+P1333.jpg,Emjard,train
+P1662.jpg,Montene,train
+P4931.jpg,voltalin,train
+P4746.jpg,napa,train
+P3358.jpg,Omeprazole,train
+P2952.jpg,Neuro-B,train
+P1985.jpg,Dexter,train
+P1655.jpg,N-Max,train
+P2498.jpg,Aristovit -B,train
+P5072.jpg,criptin,train
+P3343.jpg,Napa,train
+P1720.jpg,Neuro B,train
+P4913.jpg,voltalin,train
+P4978.jpg,normal,train
+P4325.jpg,Filmet,train
+P4539.jpg,merocil,train
+P1786.jpg,Deflacort,train
+P5545.jpg,artica,train
+P3270.jpg,Xinc B,train
+P4329.jpg,Omep,train
+P5331.jpg,alafix,train
+P3535.jpg,Omeprazole,train
+P1784.jpg,m-lucas,train
+P5524.jpg,ratinol,train
+P2550.jpg,Azosite,train
+P4734.jpg,omep,train
+P2683.jpg,Nervion,train
+P2068.jpg,Radiflex Plus,train
+P3861.jpg,Napa,train
+P1903.jpg,Viglimet,train
+P3201.jpg,Fexo,train
+P3950.jpg,Cefuroxime,train
+P4677.jpg,omeprazole,train
+P3855.jpg,Injection,train
+P5536.jpg,supp,train
+P1242.jpg,Cildip,train
+P2013.jpg,Dexter,train
+P5336.jpg,nexe mups,train
+P1809.jpg,vaptam,train
+P3143.jpg,Tryptin,train
+P3070.jpg,Nucef-CV,train
+P3348.jpg,Omeprazole,train
+P4262.jpg,Drop,train
+P1534.jpg,Prindof,train
+P1913.jpg,Neobion,train
+P5162.jpg,relentus,train
+P5174.jpg,texit,train
+P3225.jpg,Abasaglar,train
+P3259.jpg,Meropenem,train
+P2982.jpg,Aristovit-B,train
+P4849.jpg,Cefuroxime,train
+P2820.jpg,Cildip,train
+P5426.jpg,xyflo,train
+P2555.jpg,Ceevit,train
+P3727.jpg,Imipenem,train
+P1393.jpg,Torax,train
+P1906.jpg,Dexter,train
+P1643.jpg,Calcor-D,train
+P1644.jpg,Nexum,train
+P3391.jpg,Omeprazole,train
+P3531.jpg,Vasco,train
+P3829.jpg,Caprodycin,train
+P5443.jpg,torax,train
+P4765.jpg,xinc b,train
+P1471.jpg,Rohie,train
+P3356.jpg,Napa,train
+P3900.jpg,Tablet,train
+P3960.jpg,Alcet,train
+P5083.jpg,vaxitet,train
+P3380.jpg,Xinc B,train
+P2641.jpg,Sergel,train
+P3014.jpg,PG,train
+P1775.jpg,Combicid,train
+P4975.jpg,renova,train
+P5366.jpg,ceevit,train
+P3585.jpg,Syrup,train
+P1490.jpg,Calboral D,train
+P5422.jpg,phylopen,train
+P4989.jpg,omeprazole,train
+P1239.jpg,Coralcal DX,train
+P3771.jpg,Drop,train
+P3541.jpg,Rolac,train
+P1289.jpg,Fusil Plus,train
+P3952.jpg,Tablet,train
+P2743.jpg,Melpred,train
+P1960.jpg,Deflacort,train
+P2535.jpg,Pirulin,train
+P4523.jpg,drop,train
+P3393.jpg,Entecavir,train
+P2088.jpg,Dexter,train
+P2071.jpg,Delfroz,train
+P1584.jpg,Neuroxen,train
+P3472.jpg,Ceftriaxone,train
+P1449.jpg,Estes,train
+P4136.jpg,Normal,train
+P5199.jpg,nexe mups,train
+P4312.jpg,Injection,train
+P3435.jpg,Napa,train
+P3539.jpg,Voltalin,train
+P2490.jpg,Calboral-D,train
+P3604.jpg,Diet,train
+P1488.jpg,Dexter,train
+P5272.jpg,nexe,train
+P3607.jpg,Ceftriaxone,train
+P4571.jpg,cosec,train
+P4788.jpg,histacin,train
+P5321.jpg,texit,train
+P3783.jpg,Emistat,train
+P2505.jpg,Esprazo,train
+P4727.jpg,ceevit,train
+P1896.jpg,Faropen,train
+P2414.jpg,Voltalin,train
+P4204.jpg,Xinc B,train
+P2644.jpg,Bilan,train
+P5349.jpg,texit,train
+P4937.jpg,napa,train
+P1620.jpg,Neuroxen,train
+P2544.jpg,Napryn,train
+P2363.jpg,Cefrid,train
+P3285.jpg,Metronidazole,train
+P1557.jpg,Rosu 10,train
+P2805.jpg,Rivotril,train
+P2380.jpg,Orinou-D,train
+P1486.jpg,Asynta max,train
+P3246.jpg,Clopid,train
+P3177.jpg,Alcet,train
+P3724.jpg,RBS,train
+P1397.jpg,Fenadin,train
+P4334.jpg,Ometid,train
+P4587.jpg,nintoin sr,train
+P4495.jpg,inj,train
+P4354.jpg,Ansulin,train
+P2636.jpg,Nexe,train
+P1528.jpg,Avolac,train
+P4117.jpg,Tablet,train
+P2775.jpg,Sekodex,train
+P3418.jpg,Actrapid,train
+P4366.jpg,Ceftriaxone,train
+P4661.jpg,cabergol,train
+P5549.jpg,ponsal,train
+P4097.jpg,Tablet,train
+P1969.jpg,uliv 1,train
+P4946.jpg,meropen,train
+P1220.jpg,Delfraf,train
+P1206.jpg,Nufw,train
+P4851.jpg,nalbun-2.1,train
+P5348.jpg,nexe,train
+P3700.jpg,Rifagut,train
+P4724.jpg,histacin,train
+P5575.jpg,esmax,train
+P2323.jpg,Calcor-D,train
+P1980.jpg,Delfmz,train
+P3010.jpg,Othera,train
+P4347.jpg,Roxadex,train
+P3068.jpg,Seclo,train
+P1198.jpg,Paloxi,train
+P2070.jpg,Calboral DX,train
+P1320.jpg,replastw,train
+P4704.jpg,5% dns,train
+P3110.jpg,Monas,train
+P5175.jpg,maxdol,train
+P1925.jpg,Carva,train
+P4043.jpg,Ace,train
+P3449.jpg,Cap.,train
+P4419.jpg,Tablet,train
+P3446.jpg,Omep,train
+P1352.jpg,Dexter,train
+P3263.jpg,Voltalin,train
+P2981.jpg,Novelon Lite,train
+P4675.jpg,meropenem,train
+P2159.jpg,S. Uric Acid,train
+P4467.jpg,tab,train
+P4865.jpg,moxibac,train
+P1545.jpg,Dexter 60,train
+P1513.jpg,Napro A Plus,train
+P5341.jpg,nexe mups,train
+P1224.jpg,Napa,train
+P3080.jpg,Ofran,train
+P2589.jpg,Cefim-3,train
+P3721.jpg,Injection,train
+P4385.jpg,Diet,train
+P5433.jpg,remmo,train
+P4826.jpg,nalbun-1,train
+P2717.jpg,Nexe,train
+P5080.jpg,criptin,train
+P2863.jpg,Flugal,train
+P4082.jpg,Montelukast,train
+P4059.jpg,Tablet,train
+P2923.jpg,Montene,train
+P3072.jpg,Geston,train
+P1826.jpg,Ecosprin Plus,train
+P3717.jpg,Tablet,train
+P5213.jpg,nexe,train
+P1586.jpg,Nexum,train
+P4271.jpg,Napa,train
+P4753.jpg,windel plus,train
+P5017.jpg,v-cal-2,train
+P3574.jpg,Injection,train
+P3725.jpg,Diet,train
+P3613.jpg,Syrup,train
+P2026.jpg,Zymef Pro,train
+P2576.jpg,Clavutil,train
+P4939.jpg,onaseron,train
+P1865.jpg,Radiflex,train
+P3222.jpg,Napa,train
+P4365.jpg,Normal,train
+P2334.jpg,Desolon,train
+P1631.jpg,Neuro-B,train
+P3220.jpg,Omeprazole,train
+P3366.jpg,Omeprazole,train
+P4966.jpg,toco,train
+P3176.jpg,Emep,train
+P1891.jpg,Fenadin,train
+P5466.jpg,methicap,train
+P5312.jpg,viset,train
+P1542.jpg,Cildip 10,train
+P1244.jpg,Clavusef,train
+P4470.jpg,rtv,train
+P3228.jpg,Omep,train
+P1944.jpg,Maxirra,train
+P2533.jpg,Ceevit,train
+P2512.jpg,Geoton,train
+P2705.jpg,Profen,train
+P2769.jpg,Frulac,train
+P2927.jpg,Aristovit,train
+P5416.jpg,omidon,train
+P1520.jpg,Xinc B,train
+P4692.jpg,zimax,train
+P5000.jpg,linax plus,train
+P3436.jpg,Omeprazole,train
+P2482.jpg,Bron Wash,train
+P4421.jpg,Normal,train
+P5144.jpg,glysup,train
+P2108.jpg,Efodio,train
+P1578.jpg,Denixil,train
+P5227.jpg,napa,train
+P4722.jpg,emistat,train
+P3082.jpg,Neuro-B,train
+P4710.jpg,histacin,train
+P4563.jpg,nebulization,train
+P1765.jpg,Torax,train
+P3085.jpg,Neuro-B,train
+P3328.jpg,Metronidazole,train
+P3787.jpg,Norsol,train
+P5373.jpg,nervion,train
+P3461.jpg,Algin,train
+P3016.jpg,Calcor-D,train
+P4916.jpg,nalbun 2,train
+P3609.jpg,Napa,train
+P3432.jpg,Actrapid,train
+P1970.jpg,Deflacort,train
+P1664.jpg,Napa Extend,train
+P1211.jpg,Libidex,train
+P4217.jpg,Diet,train
+P3111.jpg,Ceftriaxone,train
+P3373.jpg,Napa,train
+P4368.jpg,Roxadex,train
+P3979.jpg,Histacin,train
+P5058.jpg,loxodol,train
+P2175.jpg,Indever,train
+P3092.jpg,Fremit,train
+P1358.jpg,Enjard,train
+P3837.jpg,Calboral-D,train
+P2260.jpg,Calcor-D,train
+P2937.jpg,Algin,train
+P4438.jpg,Fluclox,train
+P1284.jpg,Don A,train
+P5428.jpg,calboral,train
+P3794.jpg,Omeprazole,train
+P3917.jpg,Ketorolac,train
+P3675.jpg,Injection,train
+P4567.jpg,diet,train
+P5276.jpg,furonaaf,train
+P2943.jpg,Ferix-v,train
+P3896.jpg,Flubex,train
+P4742.jpg,protein,train
+P4008.jpg,Furotil Plus,train
+P3363.jpg,Anadol,train
+P3830.jpg,Tablet,train
+P4990.jpg,voltalin,train
+P5270.jpg,etorac,train
+P3378.jpg,Omeprazole,train
+P2582.jpg,Voltalin Suppository,train
+P1716.jpg,Tab. Calcor-D,train
+P1161.jpg,uriset,train
+P1683.jpg,Tb. Altaxc,train
+P4317.jpg,Histacin,train
+P3547.jpg,Kacin,train
+P1364.jpg,Cap. Esprazo,train
+P2469.jpg,Mecol 0.5mg,train
+P5056.jpg,Clavutil,train
+P4146.jpg,Triptin,train
+P2572.jpg,Apeclo,train
+P1382.jpg,Calboral DX,train
+P3426.jpg,Emistat,train
+P2821.jpg,Ace,train
+P2857.jpg,Xanna,train
+P4351.jpg,Comet,train
+P1959.jpg,xyril,train
+P2998.jpg,Fenix-V,train
+P3142.jpg,Biltin,train
+P1461.jpg,Don A,train
+P2731.jpg,Flamex,train
+P5178.jpg,diet,train
+P5310.jpg,nexe,train
+P1602.jpg,Escilex,train
+P5576.jpg,texit,train
+P5259.jpg,flamyd,train
+P4381.jpg,Tablet,train
+P4296.jpg,Supp.,train
+P2898.jpg,Amitip,train
+P5009.jpg,p/c,train
+P4619.jpg,diet,train
+P4413.jpg,Injection,train
+P4314.jpg,Tablet,train
+P4058.jpg,Metro,train
+P2401.jpg,Loba-G,train
+P3816.jpg,CRP,train
+P5050.jpg,texit,train
+P3589.jpg,Ceftriaxone,train
+P1468.jpg,Dexter,train
+P4211.jpg,Napa,train
+P5246.jpg,blomen,train
+P5206.jpg,cabretol,train
+P2553.jpg,Moxigram E/D,train
+P1780.jpg,Lubilax,train
+P3234.jpg,ciprox,train
+P1756.jpg,Hermoquf,train
+P5394.jpg,flamyd,train
+P4048.jpg,Tablet,train
+P3762.jpg,CRP,train
+P4268.jpg,Tablet,train
+P2595.jpg,Ceevit,train
+P3789.jpg,Drop,train
+P1236.jpg,Rosuva 5,train
+P5126.jpg,clonapex,train
+P2624.jpg,Frulac,train
+P2361.jpg,Rivotril,train
+P3417.jpg,Napa,train
+P2280.jpg,Nexum,train
+P5097.jpg,candifast,train
+P1177.jpg,Escilex 5,train
+P4660.jpg,histacin,train
+P5527.jpg,oricef,train
+P2867.jpg,Fenix-V,train
+P3329.jpg,Ketorolac,train
+P3961.jpg,Bicozin,train
+P4924.jpg,histacin,train
+P4042.jpg,Tablet,train
+P1831.jpg,Zymef,train
+P2220.jpg,Neuro-B,train
+P3968.jpg,Emep,train
+P2506.jpg,Nexum,train
+P1192.jpg,Indiver,train
+P3054.jpg,Don-A,train
+P3652.jpg,Emistat,train
+P2896.jpg,Neuro-B,train
+P1867.jpg,Calboral DX,train
+P3423.jpg,Lantus,train
+P2131.jpg,Dexter,train
+P2317.jpg,Fenix-V,train
+P2252.jpg,Amitip,train
+P2370.jpg,Itokine 50,train
+P3399.jpg,Algin,train
+P3966.jpg,Montair,train
+P2124.jpg,Zodep,train
+P2707.jpg,Oricef,train
+P5393.jpg,aneobex,train
+P2958.jpg,Barbit,train
+P3750.jpg,Tablet,train
+P5568.jpg,ponsal,train
+P4825.jpg,emistat,train
+P1562.jpg,Maxrin D,train
+P2227.jpg,Normens,train
+P3559.jpg,Syrup,train
+P1773.jpg,Calamine,train
+P2676.jpg,Spilac,train
+P5223.jpg,fanopen,train
+P3663.jpg,Diet,train
+P1754.jpg,Othera,train
+P1796.jpg,Neuroxen,train
+P2378.jpg,Maxsulin,train
+P1604.jpg,Relaxo,train
+P2714.jpg,Biltin,train
+P5295.jpg,dextac,train
+P2592.jpg,Nexe,train
+P5240.jpg,voltalin,train
+P4015.jpg,Normal,train
+P1169.jpg,Dexter,train
+P4662.jpg,coral cal,train
+P3558.jpg,Fluclox,train
+P1983.jpg,Relenfn,train
+P2199.jpg,Reelife,train
+P1843.jpg,Vildamet,train
+P5500.jpg,texit,train
+P2791.jpg,Ceevit,train
+P2787.jpg,Flamyd,train
+P3937.jpg,Omeprazole,train
+P4561.jpg,syp,train
+P5555.jpg,texit,train
+P3764.jpg,RBS,train
+P5014.jpg,amdocal,train
+P5360.jpg,vonocab,train
+P4979.jpg,ceftriaxone,train
+P2515.jpg,Calcor-D,train
+P4175.jpg,Tablet,train
+P2529.jpg,Nexum,train
+P2322.jpg,Fenix-V,train
+P2538.jpg,Flagyl,train
+P4168.jpg,Metro,train
+P2930.jpg,Purifen,train
+P2605.jpg,Esotid,train
+P3687.jpg,Kacin,train
+P1155.jpg,Biscor,train
+P5285.jpg,nexe,train
+P4332.jpg,Ketorolac,train
+P3339.jpg,Meropenem,train
+P4122.jpg,Fluclox,train
+P2416.jpg,Napa,train
+P1470.jpg,Sofbian,train
+P4650.jpg,5% dns,train
+P4322.jpg,Diet,train
+P2812.jpg,Nexe,train
+P2573.jpg,LBP following,train
+P3712.jpg,Capsule,train
+P2802.jpg,Alcet,train
+P2306.jpg,DDR-Bomg,train
+P5252.jpg,nexe mups,train
+P4947.jpg,nalbun 2,train
+P4006.jpg,Nasal,train
+P3048.jpg,Algin,train
+P2487.jpg,Voltalin,train
+P2957.jpg,Neuro-B,train
+P1910.jpg,Biscor 5,train
+P1591.jpg,Rosuva 10,train
+P1261.jpg,Combicid,train
+P1912.jpg,Rosu,train
+P1444.jpg,Dexter,train
+P4396.jpg,Tablet,train
+P1838.jpg,vigorex,train
+P5033.jpg,kacin,train
+P5414.jpg,emep,train
+P5367.jpg,torax,train
+P5216.jpg,nexe,train
+P5021.jpg,Neuroxen,train
+P1527.jpg,Lubilax,train
+P3806.jpg,Injection,train
+P2130.jpg,Vineet,train
+P2016.jpg,Viglimet,train
+P3865.jpg,Avolac,train
+P4729.jpg,voltalin,train
+P4774.jpg,budicort,train
+P4009.jpg,Rolac,train
+P1424.jpg,Feursilal,train
+P5076.jpg,nexe,train
+P4107.jpg,Capsule,train
+P1788.jpg,maxrin,train
+P2304.jpg,Rex,train
+P3079.jpg,Dexilend,train
+P5390.jpg,motigut,train
+P3264.jpg,Anlin,train
+P5547.jpg,monfast,train
+P2087.jpg,Avolac,train
+P3141.jpg,Rynuxo,train
+P3281.jpg,Emistat,train
+P4074.jpg,Cefuroxime,train
+P3471.jpg,Inj.,train
+P4216.jpg,Antazol,train
+P1425.jpg,MaxPro,train
+P5212.jpg,algin,train
+P2626.jpg,Rivo,train
+P2042.jpg,Deflacort,train
+P4497.jpg,inj,train
+P4088.jpg,Normal,train
+P2754.jpg,Napa One,train
+P4465.jpg,tab,train
+P1946.jpg,Tab Cordca,train
+P5544.jpg,purisal,train
+P2484.jpg,Nexe,train
+P5043.jpg,rupa,train
+P5102.jpg,rolac,train
+P2126.jpg,Clavutil,train
+P1137.jpg,Cefotil Plus 500,train
+P2768.jpg,Alect,train
+P2798.jpg,Nexe,train
+P1615.jpg,TAB. PENOULY,train
+P4406.jpg,Capsule,train
+P5063.jpg,texit,train
+P1811.jpg,m-lucas,train
+P4095.jpg,Tablet,train
+P2738.jpg,Roclav,train
+P4370.jpg,Fluclox,train
+P4959.jpg,5% dns,train
+P2135.jpg,Flv,train
+P2219.jpg,Naprox,train
+P2457.jpg,Alatrol,train
+P2808.jpg,Furoclav,train
+P3131.jpg,Fluelox,train
+P2440.jpg,Ceevit,train
+P3119.jpg,Fexofast,train
+P4038.jpg,Tablet,train
+P1465.jpg,m-lucas,train
+P4403.jpg,Maxpro,train
+P2112.jpg,voltalin,train
+P5165.jpg,monfast,train
+P4707.jpg,nalbun 2,train
+P4881.jpg,nebulization,train
+P5492.jpg,microgest,train
+P2269.jpg,Purifen,train
+P3491.jpg,Omeprazole,train
+P2325.jpg,Algin,train
+P1205.jpg,Dilalyof,train
+P2648.jpg,Best Fresh,train
+P4458.jpg,Injection,train
+P2511.jpg,Neuro-B,train
+P4480.jpg,metro,train
+P2140.jpg,Terxilla-SR,train
+P1249.jpg,m-lucas 10,train
+P2494.jpg,Lelox,train
+P4017.jpg,Histal,train
+P3614.jpg,Syrup,train
+P2017.jpg,Emjard,train
+P4538.jpg,inj,train
+P2489.jpg,Neuro-B,train
+P1428.jpg,replastw,train
+P2792.jpg,Lactomore,train
+P4339.jpg,Diet,train
+P2447.jpg,Momvit,train
+P4688.jpg,napa,train
+P4612.jpg,napa,train
+P2336.jpg,Esprazo,train
+P5036.jpg,don-a,train
+P4668.jpg,supp,train
+P5371.jpg,ossica,train
+P2368.jpg,Nexe,train
+P3422.jpg,Actrapid,train
+P1396.jpg,Sergel,train
+P1611.jpg,Denixil 0.5,train
+P4956.jpg,supp,train
+P2357.jpg,Torax,train
+P5141.jpg,emistat,train
+P4348.jpg,Injection,train
+P3660.jpg,Cotrim,train
+P4485.jpg,tab,train
+P2185.jpg,Metaomol,train
+P3298.jpg,Emistat,train
+P1402.jpg,Tab. clacido,train
+P5217.jpg,exium,train
+P2446.jpg,Spilac F,train
+P2094.jpg,Algin,train
+P3616.jpg,Syrup,train
+P4242.jpg,Histat,train
+P4096.jpg,Monas,train
+P3981.jpg,Normal,train
+P1743.jpg,Moumcaze,train
+P3703.jpg,Capsule,train
+P2874.jpg,Maxima,train
+P5100.jpg,cbc,train
+P5473.jpg,fixgut,train
+P2979.jpg,Broxolite,train
+P2709.jpg,Nexe,train
+P2786.jpg,Oricef,train
+P3485.jpg,Rivarox,train
+P3345.jpg,Monas,train
+P3152.jpg,Alatrol,train
+P3088.jpg,Esprazo,train
+P2437.jpg,Pronex Mups,train
+P3135.jpg,Thyrox,train
+P1698.jpg,Tab. Neuro.B,train
+P4373.jpg,Ceftriaxone,train
+P2838.jpg,Solon,train
+P4103.jpg,Diet,train
+P5436.jpg,ceevit,train
+P4714.jpg,supp,train
+P1987.jpg,Cildip,train
+P2933.jpg,Fossical D,train
+P2759.jpg,Rolac,train
+P3125.jpg,Omeprazole,train
+P1390.jpg,Tab. Esotid,train
+P1753.jpg,Torax,train
+P3467.jpg,Omeprazole,train
+P1421.jpg,Xinc-B,train
+P1581.jpg,menoril,train
+P2577.jpg,Sanbin,train
+P2602.jpg,Glyxan,train
+P3178.jpg,Ace power,train
+P4560.jpg,dicaltrol,train
+P4868.jpg,emistat,train
+P3245.jpg,Vibrenta,train
+P4701.jpg,napa,train
+P4179.jpg,Bicozin,train
+P1962.jpg,Temlonil,train
+P4169.jpg,Injection,train
+P3140.jpg,Biltin,train
+P5496.jpg,nexe,train
+P1625.jpg,Flugal,train
+P3678.jpg,Nacl,train
+P4477.jpg,Ceftriaxone,train
+P1501.jpg,Roxtal XP,train
+P4522.jpg,nasal,train
+P2655.jpg,Nexe Mups,train
+P4540.jpg,inj,train
+P3699.jpg,Tablet,train
+P3473.jpg,Metronidazole,train
+P1495.jpg,Calboral Dx,train
+P4617.jpg,tab,train
+P3514.jpg,Napa,train
+P5497.jpg,nexe,train
+P2065.jpg,Nexum mups 20,train
+P4407.jpg,Voltalin,train
+P4473.jpg,Hepanor,train
+P3279.jpg,Ceftriaxone,train
+P4386.jpg,Omeprazole,train
+P3200.jpg,Napa,train
+P1651.jpg,Fenix-V,train
+P5368.jpg,clonapex,train
+P1760.jpg,Roxim,train
+P2399.jpg,Clavutil,train
+P1306.jpg,Tab. Neuro-B,train
+P4781.jpg,5% dns,train
+P3658.jpg,V-plex,train
+P4694.jpg,syp,train
+P2929.jpg,Dexlor,train
+P2571.jpg,Vonacab,train
+P4158.jpg,Respazit,train
+P2665.jpg,Nexe Mups,train
+P2403.jpg,Valex CR,train
+P5424.jpg,torax,train
+P1730.jpg,Libidex,train
+P2844.jpg,Garcon,train
+P3332.jpg,Emistat,train
+P2081.jpg,Algin,train
+P4313.jpg,Sidobac,train
+P3818.jpg,Ceftron,train
+P1524.jpg,Calboral D,train
+P3203.jpg,Omeprazole,train
+P5200.jpg,torax,train
+P3109.jpg,Fenadin,train
+P1279.jpg,Calboral-DX,train
+P2880.jpg,Calcor-D,train
+P3945.jpg,Capsule,train
+P2028.jpg,Delfmz 30,train
+P1473.jpg,Dexter,train
+P2358.jpg,Fixgut,train
+P5288.jpg,axim cv,train
+P3272.jpg,Tnaxyl,train
+P1566.jpg,m-lucas 10,train
+P5530.jpg,emep,train
+P1878.jpg,Bisoren,train
+P2869.jpg,Nexum,train
+P5574.jpg,napa,train
+P1432.jpg,rofnp,train
+P1670.jpg,Creston,train
+P4343.jpg,Flamex,train
+P4637.jpg,inj,train
+P1427.jpg,Algin,train
+P3468.jpg,tab.,train
+P1818.jpg,Clacef,train
+P3489.jpg,Endever,train
+P3059.jpg,Nexum,train
+P4854.jpg,protein,train
+P1873.jpg,Rosuva,train
+P4743.jpg,diet,train
+P2396.jpg,Tosou 50,train
+P3743.jpg,Norsol,train
+P3940.jpg,Tablet,train
+P4291.jpg,Voltalin,train
+P2096.jpg,Neuroxen,train
+P1130.jpg,Dexter,train
+P1999.jpg,Escilex 5,train
+P1932.jpg,Ecosprin,train
+P1636.jpg,Calcor-Dx,train
+P5007.jpg,diet,train
+P1530.jpg,Algin,train
+P3840.jpg,Calboral-D,train
+P4763.jpg,solupred,train
+P1328.jpg,Tab. Calboral,train
+P3694.jpg,Cefuroxime,train
+P1580.jpg,Revere,train
+P5218.jpg,torax,train
+P3563.jpg,Diet,train
+P5404.jpg,torax,train
+P4654.jpg,napa,train
+P4106.jpg,Paracetamol,train
+P4336.jpg,Ansulin R,train
+P3015.jpg,Fenix-V,train
+P2845.jpg,Neuro-B,train
+P4272.jpg,Micoral gel,train
+P3833.jpg,Cotrim,train
+P1674.jpg,Fenix-V,train
+P2569.jpg,Bexitrol,train
+P3403.jpg,Fexo,train
+P5385.jpg,etorac,train
+P3057.jpg,Anitip,train
+P1758.jpg,Denixil,train
+P5407.jpg,relentus,train
+P1437.jpg,Tab. Normens,train
+P4546.jpg,inj,train
+P5315.jpg,pase,train
+P2458.jpg,Todol,train
+P1549.jpg,Calboral Dx,train
+P4171.jpg,Ketorolac,train
+P1225.jpg,Paloxi,train
+P1263.jpg,Dexter,train
+P3301.jpg,Fexo,train
+P3780.jpg,Vancomycin,train
+P4942.jpg,toco,train
+P3374.jpg,Omeprazole,train
+P5138.jpg,nexe,train
+P3295.jpg,Voltalin,train
+P3081.jpg,Anitip,train
+P2900.jpg,Calcor-D,train
+P3405.jpg,Meropenem,train
+P1117.jpg,Clavusef 500,train
+P4328.jpg,Capsule,train
+P5539.jpg,torax,train
+P3083.jpg,Calcor-D,train
+P4380.jpg,Antazol,train
+P4674.jpg,o2 inhalation,train
+P5488.jpg,microgest,train
+P2236.jpg,Naprox,train
+P3988.jpg,Tablet,train
+P1714.jpg,Deflacort,train
+P2827.jpg,Ceftron,train
+P4633.jpg,emistat,train
+P2706.jpg,Faenor,train
+P4270.jpg,Tablet,train
+P1334.jpg,Neurolin,train
+P1902.jpg,Dexter,train
+P4592.jpg,vitabin,train
+P4116.jpg,Bislol,train
+P3175.jpg,Trerox,train
+P5120.jpg,phylopen,train
+P3922.jpg,Rolac,train
+P4159.jpg,Tablet,train
+P2697.jpg,Nexe,train
+P4801.jpg,meropen,train
+P5330.jpg,purisal,train
+P4453.jpg,Voltalin,train
+P5511.jpg,napa one,train
+P2473.jpg,Nexe mups,train
+P3145.jpg,Matina,train
+P1394.jpg,Calboral-Dx,train
+P1191.jpg,Escilex,train
+P2214.jpg,Neuro-B,train
+P1515.jpg,Indover 10,train
+P1706.jpg,Combicid,train
+P2497.jpg,Zenup,train
+P5566.jpg,flamyd,train
+P4372.jpg,Injection,train
+P3681.jpg,Injection,train
+P4397.jpg,Histacin,train
+P5391.jpg,nexe,train
+P4302.jpg,Tablet,train
+P3943.jpg,Ketorolac,train
+P2895.jpg,Nexum,train
+P5194.jpg,becobion,train
+P2388.jpg,Xiva,train
+P5166.jpg,ambrox,train
+P3386.jpg,Napa,train
+P1648.jpg,Neuro-B,train
+P1498.jpg,Neurolin 10,train
+P2689.jpg,Esoral,train
+P4165.jpg,Ceftriaxone,train
+P3095.jpg,Algin,train
+P5345.jpg,esmax,train
+P1469.jpg,Neurolin,train
+P5003.jpg,vasco,train
+P3379.jpg,Ceevit,train
+P4474.jpg,cap,train
+P2841.jpg,Calboral D,train
+P2177.jpg,Bilfast,train
+P1713.jpg,Docopc,train
+P1641.jpg,fun cream,train
+P5039.jpg,coral,train
+P4415.jpg,Tablet,train
+P3610.jpg,Ceftriaxone,train
+P2210.jpg,Calboral-D,train
+P3989.jpg,Tablet,train
+P5382.jpg,voltalin,train
+P5064.jpg,exium,train
+P2424.jpg,Maxuline-R,train
+P2941.jpg,Nexum,train
+P1915.jpg,Rosu,train
+P1916.jpg,Nonum,train
+P4610.jpg,omeprazole,train
+P3112.jpg,Paracetamol,train
+P5495.jpg,finix,train
+P3822.jpg,Libott-S JR,train
+P2660.jpg,Napa One,train
+P2540.jpg,Algin,train
+P4672.jpg,protein,train
+P4973.jpg,metro,train
+P1203.jpg,Glymfa,train
+P4935.jpg,protein,train
+P3483.jpg,Nalbun - 2,train
+P1139.jpg,Dexter,train
+P3853.jpg,Ceftriaxone,train
+P2692.jpg,Ceevit,train
+P2099.jpg,Dexter 60,train
+P2842.jpg,Esprozo,train
+P4860.jpg,emistat,train
+P2225.jpg,Amitip,train
+P4469.jpg,tab,train
+P2012.jpg,xyril,train
+P4057.jpg,Ceftriaxone,train
+P5187.jpg,omidon,train
+P4874.jpg,nalbun-2,train
+P5219.jpg,emistat,train
+P1861.jpg,Dexter,train
+P2583.jpg,Rolac,train
+P4281.jpg,Tablet,train
+P5316.jpg,prechery,train
+P3639.jpg,Lasix,train
+P3258.jpg,Ansulin R,train
+P2032.jpg,Denixil,train
+P5562.jpg,alafix,train
+P4691.jpg,inj,train
+P3640.jpg,Injection,train
+P3561.jpg,Injection,train
+P2073.jpg,clavusef,train
+P4153.jpg,Maxima,train
+P4357.jpg,Neurobest,train
+P1839.jpg,Gintex,train
+P4346.jpg,Dexamethason,train
+P1810.jpg,Dexter,train
+P1827.jpg,Cildip,train
+P3486.jpg,Edeloss,train
+P3390.jpg,Rivotril,train
+P4702.jpg,protein,train
+P1140.jpg,Asynta max,train
+P2011.jpg,Zovic Gold,train
+P4827.jpg,napa,train
+P2043.jpg,Nexum,train
+P4194.jpg,Normal,train
+P4110.jpg,Fexofast,train
+P5147.jpg,norium,train
+P4409.jpg,Injection,train
+P2395.jpg,N-max,train
+P1605.jpg,Napa Rapid,train
+P4757.jpg,levofloxacin,train
+P2347.jpg,Zymat Pro,train
+P1398.jpg,Tab. Flamex,train
+P2114.jpg,Nitr,train
+P3216.jpg,Fexo,train
+P2374.jpg,Clavutil,train
+P3515.jpg,Omeprazole,train
+P1694.jpg,Mitpr,train
+P2565.jpg,Xylio,train
+P2119.jpg,Alolrol,train
+P5244.jpg,dextac,train
+P3873.jpg,Meropenem,train
+P1708.jpg,Nexum,train
+P4904.jpg,omeprazole,train
+P3647.jpg,Lasix,train
+P2479.jpg,Nexe,train
+P2133.jpg,Rivotril,train
+P1798.jpg,Denixil,train
+P3545.jpg,Diet,train
+P1569.jpg,Lubilax,train
+P4593.jpg,tab,train
+P4762.jpg,solupred,train
+P3196.jpg,Napa,train
+P4968.jpg,ceftriaxone,train
+P4157.jpg,Tablet,train
+P2822.jpg,Ace XR,train
+P5131.jpg,solupred,train
+P2376.jpg,Trocar SR,train
+P3117.jpg,Paracetamol,train
+P1415.jpg,Rcef-Dx,train
+P2677.jpg,Lacto,train
+P3144.jpg,Lindac,train
+P1711.jpg,Clacef,train
+P3536.jpg,Nalbun - 2,train
+P3261.jpg,Emistat,train
+P5013.jpg,linux plus,train
+P4800.jpg,histacin,train
+P4986.jpg,napa,train
+P1547.jpg,Dexter 60,train
+P3715.jpg,Syrup,train
+P2181.jpg,Tryptin,train
+P5164.jpg,doxiva,train
+P1678.jpg,Neuro-B,train
+P4791.jpg,diet,train
+P4256.jpg,Normal,train
+P5328.jpg,monfast,train
+P4501.jpg,tryptin,train
+P5326.jpg,texit,train
+P4408.jpg,Omeprazole,train
+P2320.jpg,Barbit,train
+P2848.jpg,Filmet,train
+P3737.jpg,Iracet,train
+P4699.jpg,kacin,train
+P2836.jpg,Ocef,train
+P3751.jpg,Ursocol,train
+P3533.jpg,Cefuroxime,train
+P3271.jpg,Emistat,train
+P3516.jpg,Capsule,train
+P4298.jpg,Tablet,train
+P2415.jpg,Actilac,train
+P4144.jpg,Alatrol,train
+P4180.jpg,Acemox,train
+P5002.jpg,xinc b,train
+P3219.jpg,Cefixime,train
+P3021.jpg,Naprosin Plus,train
+P2721.jpg,Nexe,train
+P2476.jpg,Tryptin,train
+P4940.jpg,xinc b,train
+P3294.jpg,Rolac,train
+P3529.jpg,Tablet,train
+P4820.jpg,high,train
+P3404.jpg,Aminosol,train
+P5035.jpg,nexe,train
+P2264.jpg,Geoton,train
+P4221.jpg,Diet,train
+P2098.jpg,Radiflex Plus,train
+P1919.jpg,Clacef,train
+P2843.jpg,Algin,train
+P5135.jpg,loba-g,train
+P1575.jpg,Cildip 10,train
+P2039.jpg,vorirox,train
+P5075.jpg,flux,train
+P2327.jpg,Montene,train
+P2404.jpg,Fexolet M,train
+P3508.jpg,Rolac,train
+P1157.jpg,Neumig,train
+P2100.jpg,Salost Dx,train
+P2109.jpg,Ovit-A,train
+P4359.jpg,Billi,train
+P2548.jpg,Roclav,train
+P2690.jpg,Torax,train
+P1159.jpg,Dexter,train
+P2616.jpg,Rozita,train
+P5067.jpg,flux,train
+P1290.jpg,Cildip 10,train
+P2485.jpg,Doxicap,train
+P4813.jpg,histal,train
+P4440.jpg,Fexofenadine,train
+P5357.jpg,texit,train
+P4305.jpg,Normal,train
+P3815.jpg,CBC,train
+P4321.jpg,Tablet,train
+P2771.jpg,Voltalin,train
+P2420.jpg,Rotalac,train
+P2510.jpg,Xyril,train
+P3065.jpg,Barbit,train
+P1702.jpg,Lubilax 24,train
+P4549.jpg,anadol,train
+P3162.jpg,Resfazit,train
+P2018.jpg,Cefotil Plus,train
+P1904.jpg,Empofi,train
+P1280.jpg,Dexter 60,train
+P1118.jpg,m-lucas 10,train
+P5470.jpg,miraba,train
+P5123.jpg,fixgut,train
+P1974.jpg,Denixil,train
+P5205.jpg,roclav,train
+P3599.jpg,Syrup,train
+P4807.jpg,nalbun 2,train
+P2726.jpg,Frulac,train
+P2908.jpg,Algin,train
+P3045.jpg,Algin,train
+P2170.jpg,Telmidip,train
+P2674.jpg,Flux,train
+P3869.jpg,Sergel,train
+P4076.jpg,Paracetamol,train
+P1173.jpg,feeviu,train
+P2928.jpg,Zesup,train
+P3043.jpg,Calcor-D,train
+P4565.jpg,windel plus,train
+P3686.jpg,Meropenem,train
+P3933.jpg,Voltalin,train
+P4371.jpg,Capsule,train
+P4418.jpg,Fexofenadine,train
+P1949.jpg,Cildip 5,train
+P5346.jpg,x-dol,train
+P2519.jpg,Clavutil,train
+P5098.jpg,bilaxe,train
+P4950.jpg,p/c,train
+P2737.jpg,Nexe,train
+P2724.jpg,Voltalin,train
+P1895.jpg,Calboral,train
+P3744.jpg,Napa,train
+P3406.jpg,Napa,train
+P3000.jpg,Neuro-B,train
+P2212.jpg,Algin,train
+P4430.jpg,Tablet,train
+P2455.jpg,Doximax,train
+P2593.jpg,Don-A,train
+P1930.jpg,Lubilax,train
+P5320.jpg,nexe mups,train
+P5054.jpg,monfast,train
+P3240.jpg,Emistat,train
+P5350.jpg,texit,train
+P5538.jpg,ligazid,train
+P3367.jpg,Ceftriaxone,train
+P2089.jpg,Protio,train
+P4111.jpg,Tablet,train
+P1519.jpg,Don A,train
+P3765.jpg,Meropenem,train
+P5448.jpg,voltalin,train
+P1828.jpg,Neuroxen,train
+P1553.jpg,Neurolin,train
+P1413.jpg,Nabu,train
+P5461.jpg,tarlica,train
+P1266.jpg,m-lucas 10,train
+P4441.jpg,Montelukast,train
+P3165.jpg,Svcset,train
+P4535.jpg,diabetic,train
+P2292.jpg,Neuro-B,train
+P3182.jpg,Rolac,train
+P3757.jpg,Capsule,train
+P4831.jpg,o2 inhalation,train
+P1460.jpg,relenten,train
+P4054.jpg,Diet,train
+P1386.jpg,D-cop,train
+P3557.jpg,Arlin,train
+P5145.jpg,nexe mups,train
+P2903.jpg,Neuro-B,train
+P1392.jpg,Tb. Defrol,train
+P1820.jpg,Doxoven,train
+P1871.jpg,verqon,train
+P1365.jpg,Tab. Naprox,train
+P1438.jpg,Tab. Maxpro,train
+P1598.jpg,m-lucas 10,train
+P3164.jpg,Regular,train
+P2083.jpg,Dexter,train
+P4162.jpg,Regler,train
+P1937.jpg,Microgest,train
+P3046.jpg,Neuro-B,train
+P5386.jpg,filmet,train
+P2427.jpg,Optimax,train
+P2936.jpg,Nexum,train
+P4964.jpg,vasco,train
+P1371.jpg,Tab. Cefotil plus,train
+P3594.jpg,Syrup,train
+P1667.jpg,Montene,train
+P1862.jpg,Asynta,train
+P1431.jpg,Biscor 5,train
+P2258.jpg,Fenix-V,train
+P2579.jpg,Drexy,train
+P5506.jpg,nexe,train
+P1132.jpg,Neuroxen,train
+P3902.jpg,Tablet,train
+P2046.jpg,Lubilax,train
+P4526.jpg,rolac,train
+P3677.jpg,Nebulization,train
+P5020.jpg,metaconil,train
+P1484.jpg,Calboral,train
+P1303.jpg,Tab. Naprosyn Plus,train
+P2321.jpg,Microgest,train
+P3985.jpg,Rolac,train
+P4121.jpg,Ceftriaxone,train
+P2248.jpg,Flugal,train
+P3368.jpg,Anadol,train
+P3800.jpg,CRP,train
+P2309.jpg,Tofen,train
+P4671.jpg,high,train
+P1738.jpg,TPC,train
+P2596.jpg,Voltalin,train
+P1522.jpg,Greenox,train
+P2060.jpg,Delfrz,train
+P3552.jpg,Emistat,train
+P5380.jpg,clonapex,train
+P3774.jpg,Injection,train
+P4315.jpg,Paracetamol,train
+P1850.jpg,Don A,train
+P1951.jpg,Denixil,train
+P2651.jpg,Gavisus,train
+P5355.jpg,alafix,train
+P4914.jpg,5% dns,train
+P1257.jpg,Escilex 5,train
+P1752.jpg,Cifaclav,train
+P1455.jpg,ubicore E,train
+P1511.jpg,Carbimazofe,train
+P4841.jpg,windel plus,train
+P2949.jpg,Folzin-Cl,train
+P1521.jpg,Filwel Gold,train
+P1834.jpg,Algin,train
+P2166.jpg,Bilfastl,train
+P4295.jpg,Voltalin,train
+P1166.jpg,Viglimet,train
+P2691.jpg,Motigut,train
+P5401.jpg,axim,train
+P5196.jpg,loba-g,train
+P2239.jpg,Calbo-D,train
+P3646.jpg,Ceftriaxone,train
+P2351.jpg,Esipram,train
+P4350.jpg,Fexofenadine,train
+P3554.jpg,Voltalin,train
+P2638.jpg,Filmet,train
+P2882.jpg,Naprox,train
+P4378.jpg,Histacin,train
+P2931.jpg,Rabe,train
+P1459.jpg,Napro A Plus,train
+P1336.jpg,Xanra,train
+P2471.jpg,Rexrisx-SR,train
+P5186.jpg,torax,train
+P2650.jpg,Filofer,train
+P5032.jpg,algin,train
+P4130.jpg,Napa,train
+P3997.jpg,ECG,train
+P4390.jpg,Maxsulin R,train
+P3455.jpg,Omidon,train
+P3704.jpg,Flugal,train
+P4046.jpg,Capsule,train
+P1221.jpg,Peridon,train
+P4590.jpg,p/c,train
+P1292.jpg,Nutrifil Gold,train
+P1227.jpg,Dexter 60,train
+P4524.jpg,diet,train
+P5570.jpg,alafix,train
+P4673.jpg,diet,train
+P4353.jpg,Voltalin,train
+P4197.jpg,Emep,train
+P4412.jpg,Ceftriaxone,train
+P4360.jpg,Feryx,train
+P4751.jpg,histacin,train
+P4888.jpg,windel plus,train
+P5258.jpg,maxdol,train
+P2167.jpg,Doxicap,train
+P5184.jpg,phylopen,train
+P3893.jpg,Sergel,train
+P3252.jpg,Emistat,train
+P2654.jpg,A-flux,train
+P1274.jpg,Protio,train
+P3381.jpg,Xinc B,train
+P1603.jpg,Dexter,train
+P4566.jpg,budicort,train
+P4697.jpg,Ceftriaxone,train
+P4664.jpg,windel plus,train
+P2894.jpg,Flugal,train
+P5069.jpg,top,train
+P2917.jpg,Lecor,train
+P5515.jpg,voltalin,train
+P4432.jpg,Bizoran,train
+P1526.jpg,Traxyl,train
+P1881.jpg,Etorix,train
+P3844.jpg,Tablet,train
+P3803.jpg,Meropen,train
+P5469.jpg,voxbone,train
+P1217.jpg,Bislol 5,train
+P2463.jpg,Febusful,train
+P5485.jpg,femotol,train
+P3924.jpg,Roxadex,train
+P3987.jpg,Fenadin,train
+P1307.jpg,Tab. Calboral,train
+P5572.jpg,monfast,train
+P4943.jpg,napa,train
+P3190.jpg,Alcef,train
+P4530.jpg,diet,train
+P1269.jpg,Calboral Dx,train
+P1148.jpg,Dexter,train
+P5061.jpg,loxodol,train
+P4309.jpg,Biltin,train
+P1816.jpg,Dexter,train
+P3999.jpg,Syrup,train
+P2516.jpg,Calboral-D,train
+P2977.jpg,Bilista,train
+P4439.jpg,Traxyl,train
+P2729.jpg,Roclav,train
+P4750.jpg,xinc b,train
+P1825.jpg,Prnzofress,train
+P4161.jpg,Capsule,train
+P4102.jpg,Bizoran,train
+P2840.jpg,Fenix-V,train
+P4086.jpg,Alrin,train
+P1576.jpg,Biscor,train
+P4001.jpg,Syrup,train
+P3172.jpg,Biltant,train
+P4836.jpg,liberts,train
+P3448.jpg,Tab.,train
+P1732.jpg,Estes,train
+P1288.jpg,Dophyllin,train
+P1854.jpg,Dexter,train
+P4604.jpg,ceftazidime,train
+P3206.jpg,Fuclav,train
+P4333.jpg,Omeprazole,train
+P2752.jpg,Flexibac,train
+P1710.jpg,tomy,train
+P2531.jpg,Omidon,train
+P4178.jpg,Alcet,train
+P2832.jpg,Germicord,train
+P4652.jpg,vancomycin,train
+P4114.jpg,Thyrox,train
+P4934.jpg,ceftriaxone,train
+P2509.jpg,Calboral-D,train
+P3221.jpg,Fixal,train
+P3308.jpg,Metronidazole,train
+P4741.jpg,high,train
+P4970.jpg,emistat,train
+P4395.jpg,Emep,train
+P3790.jpg,Tazid,train
+P5049.jpg,coral-dx,train
+P1563.jpg,Telfro max,train
+P4342.jpg,Ronem,train
+P3183.jpg,Triject,train
+P3674.jpg,Meropenem,train
+P2431.jpg,Clonapex,train
+P2913.jpg,Naprox plus,train
+P2434.jpg,Etorix,train
+P1357.jpg,Bisoren,train
+P3732.jpg,Syrup,train
+P1642.jpg,Fenix-V,train
+P3706.jpg,Capsule,train
+P3901.jpg,Rolac,train
+P1859.jpg,Neuroxen,train
+P5319.jpg,fexo,train
+P3238.jpg,Meropenem,train
+P3812.jpg,Napa,train
+P3894.jpg,Tablet,train
+P1715.jpg,Dexter,train
+P2433.jpg,Nexe mups,train
+P2517.jpg,Neuro-B,train
+P5311.jpg,algecal,train
+P4265.jpg,Capsule,train
+P5101.jpg,rbs,train
+P4120.jpg,Normal,train
+P5509.jpg,nexe,train
+P2030.jpg,Viglimet,train
+P5233.jpg,phylopen,train
+P2409.jpg,Flux,train
+P4992.jpg,histacin,train
+P5490.jpg,femotol,train
+P3441.jpg,Diet,train
+P4972.jpg,voltalin,train
+P5095.jpg,anustat,train
+P4958.jpg,ascoson,train
+P1830.jpg,Cefotil Plus,train
+P5306.jpg,ostocal,train
+P4203.jpg,Tablet,train
+P1869.jpg,Doxoven,train
+P3071.jpg,Montene,train
+P4873.jpg,meropenem,train
+P3995.jpg,CBC,train
+P4299.jpg,Napa,train
+P1635.jpg,Nuvifer,train
+P1201.jpg,Algin,train
+P5557.jpg,texit,train
+P2438.jpg,Napa one,train
+P5143.jpg,paveset,train
+P2040.jpg,xyril,train
+P5406.jpg,ceevit,train
+P3331.jpg,Pethidine,train
+P1898.jpg,Doxoven,train
+P1450.jpg,Escilex,train
+P3186.jpg,Renova,train
+P3133.jpg,Montelukast,train
+P2069.jpg,Neuroxen,train
+P1947.jpg,Maxpro,train
+P5105.jpg,algin,train
+P2035.jpg,Napa extra,train
+P3649.jpg,Diet,train
+P1302.jpg,Tab.Don-A,train
+P1285.jpg,Nexum,train
+P2653.jpg,Luminus,train
+P1573.jpg,Neuroxen,train
+P3671.jpg,Napa,train
+P4391.jpg,Flux,train
+P2441.jpg,Biltin 20,train
+P2238.jpg,Neuro-B,train
+P5140.jpg,xamic,train
+P2417.jpg,Cefaclav,train
+P4492.jpg,meropenem,train
+P4749.jpg,ceevit,train
+P4483.jpg,cap,train
+P5153.jpg,texit,train
+P4258.jpg,Maxpro,train
+P1448.jpg,Dexter,train
+P2922.jpg,Nucef-cv,train
+P3623.jpg,Iracet,train
+P3138.jpg,Ceftriaxone,train
+P3139.jpg,Napa,train
+P2990.jpg,Neuro-B,train
+P5302.jpg,nuloc,train
+P1433.jpg,Nabumet,train
+P1957.jpg,Gintex,train
+P4212.jpg,Capsule,train
+P2329.jpg,Geoton,train
+P4848.jpg,liberts,train
+P4297.jpg,Kefuclav,train
+P3266.jpg,Omep,train
+P3342.jpg,Rolac,train
+P5388.jpg,ratinol,train
+P2611.jpg,Merven-SR,train
+P1901.jpg,Bisoren,train
+P1923.jpg,Paloxi,train
+P1174.jpg,Delfnj,train
+P4105.jpg,Tablet,train
+P3052.jpg,Flugal,train
+P5267.jpg,supp,train
+P4598.jpg,syp,train
+P2833.jpg,Glysup,train
+P3293.jpg,Emistat,train
+P2263.jpg,Neuro-B,train
+P2113.jpg,Ecosprin,train
+P4930.jpg,ointment,train
+P5523.jpg,omidon,train
+P4190.jpg,Aropen,train
+P2524.jpg,Tofen,train
+P3770.jpg,Nasal,train
+P1892.jpg,Fenadin,train
+P5318.jpg,montene,train
+P5116.jpg,esmax,train
+P1406.jpg,Tab. CEEVIX,train
+P5520.jpg,flamyd,train
+P1550.jpg,Prindof,train
+P3465.jpg,Omidon,train
+P3850.jpg,Nacl,train
+P3211.jpg,Montinex,train
+P1846.jpg,Calboral,train
+P2077.jpg,Delfrnz,train
+P5253.jpg,myolax,train
+P3395.jpg,Nutridex,train
+P2115.jpg,Rosetn,train
+P2891.jpg,Reef-Dx,train
+P4392.jpg,Tablet,train
+P1447.jpg,Denixil,train
+P3741.jpg,Nasal,train
+P2513.jpg,Coralcal-D,train
+P2856.jpg,Neuro-B,train
+P2213.jpg,Garcon,train
+P5010.jpg,xinc b,train
+P1462.jpg,xinc,train
+P1268.jpg,Mig 2.5,train
+P4885.jpg,napa,train
+P2234.jpg,Normens,train
+P1973.jpg,Xinc,train
+P2092.jpg,Dexter,train
+P5342.jpg,esmax,train
+P5091.jpg,menofemin,train
+P3336.jpg,Omeprazole,train
+P4696.jpg,inj,train
+P1785.jpg,Doxoven,train
+P2128.jpg,Lipicon,train
+P4889.jpg,budicort,train
+P5188.jpg,diet,train
+P4893.jpg,emistat,train
+P5322.jpg,texit,train
+P3011.jpg,Myolax,train
+P5451.jpg,phylopen,train
+P2331.jpg,Rabe,train
+P3122.jpg,Bislol,train
+P1143.jpg,Emlidus,train
+P5449.jpg,supp,train
+P4866.jpg,omeprazole,train
+P5155.jpg,xinc,train
+P4829.jpg,xinc b,train
+P2001.jpg,Don A,train
+P5354.jpg,ponsal,train
+P2064.jpg,Nufw,train
+P3820.jpg,Napa,train
+P3527.jpg,Emistat,train
+P5169.jpg,vasco,train
+P5561.jpg,texit,train
+P1506.jpg,Flexinor,train
+P4818.jpg,voltalin,train
+P5171.jpg,monfast,train
+P4666.jpg,napa,train
+P3424.jpg,Ceftriaxone,train
+P4498.jpg,glanine,train
+P2062.jpg,Pelverin,train
+P5263.jpg,ratinol,train
+P3493.jpg,Emistat,train
+P1322.jpg,Tab. Etorix,train
+P4341.jpg,Meropenem,train
+P2462.jpg,Merdin,train
+P4149.jpg,Napa,train
+P3841.jpg,Folison,train
+P3066.jpg,Fenix-V,train
+P2061.jpg,volirac max,train
+P3551.jpg,Tablet,train
+P1689.jpg,Nonum,train
+P2986.jpg,Neuro-B,train
+P5004.jpg,voltalin,train
+P4005.jpg,Famolack,train
+P4163.jpg,Sucsef,train
+P5026.jpg,doxva,train
+P3600.jpg,Valex,train
+P2776.jpg,Nexe,train
+P4550.jpg,arlin,train
+P3994.jpg,Syrup,train
+P2924.jpg,Neuro-B,train
+P2560.jpg,Nalbun,train
+P3959.jpg,Emep,train
+P4233.jpg,Diet,train
+P4855.jpg,meropen,train
+P2139.jpg,Febustat,train
+P3060.jpg,Neuro-B,train
+P4745.jpg,clindamycin,train
+P4189.jpg,Injection,train
+P4794.jpg,nalbun 2,train
+P1247.jpg,Protio,train
+P4505.jpg,tab,train
+P4068.jpg,Capsule,train
+P4337.jpg,Cefuroxime,train
+P2477.jpg,Todet,train
+P4188.jpg,Diabetic,train
+P1476.jpg,Calboral D,train
+P5275.jpg,Rivotril,train
+P3863.jpg,Meropenem,train
+P1952.jpg,Vildamet,train
+P2770.jpg,Ceevit,train
+P4173.jpg,Omeprazole,train
+P2110.jpg,Lactomone,train
+P4414.jpg,Omeprazole,train
+P5552.jpg,texit,train
+P3321.jpg,Voltalin,train
+P5236.jpg,fixgut,train
+P3576.jpg,Emistat,train
+P1483.jpg,Dexter,train
+P3482.jpg,Napa,train
+P1466.jpg,Denixil,train
+P4450.jpg,Omeprazole,train
+P5232.jpg,afix,train
+P1835.jpg,Escilex 5,train
+P4338.jpg,Metronidazole,train
+P4468.jpg,Biscor,train
+P5397.jpg,maxdol,train
+P5031.jpg,anadol,train
+P1127.jpg,uliv 150,train
+P5011.jpg,histacin,train
+P3248.jpg,Nidocard RTD,train
+P2966.jpg,Doxiva,train
+P1917.jpg,Neuroxen,train
+P5528.jpg,diet,train
+P3935.jpg,Rolac,train
+P3807.jpg,Napa,train
+P1214.jpg,E-vit,train
+P1250.jpg,Dophyllin,train
+P4024.jpg,Tablet,train
+P3504.jpg,Inj.,train
+P4726.jpg,p/c,train
+P4444.jpg,Bislol,train
+P4361.jpg,CBC,train
+P5505.jpg,nexe,train
+P5093.jpg,bilaxe,train
+P3396.jpg,Aminosol,train
+P3032.jpg,Neuro-B,train
+P4655.jpg,nalbun 2,train
+P4983.jpg,linax plus,train
+P4363.jpg,Voltalin,train
+P3064.jpg,Neuro-B,train
+P4682.jpg,coral cal d,train
+P4584.jpg,diet,train
+P4045.jpg,Fexofast,train
+P2997.jpg,Calcor-D,train
+P2789.jpg,Torax,train
+P1638.jpg,Rupa,train
+P2989.jpg,Omidon,train
+P3778.jpg,Injection,train
+P3376.jpg,Nalbun,train
+P2407.jpg,Nexe mups,train
+P3469.jpg,Algin,train
+P2076.jpg,Paloxi,train
+P4867.jpg,nalbun-2,train
+P5154.jpg,texit,train
+P2247.jpg,Normens,train
+P3730.jpg,Histacin,train
+P3337.jpg,Rivotril,train
+P1540.jpg,Syp. urisef,train
+P2048.jpg,xinc,train
+P4670.jpg,diet,train
+P1599.jpg,Rosu 10,train
+P3167.jpg,Ceftriaxone,train
+P4635.jpg,inj,train
+P2824.jpg,Anadol,train
+P5090.jpg,oxycol,train
+P4679.jpg,ceevit,train
+P2601.jpg,Azinil,train
+P3734.jpg,Drop,train
+P2330.jpg,Purifen,train
+P3571.jpg,Napa,train
+P3759.jpg,Avolac,train
+P2800.jpg,Napa One,train
+P5419.jpg,clonapex,train
+P3102.jpg,Metro,train
+P4243.jpg,Supp.,train
+P3283.jpg,Nalbun-Z,train
+P1945.jpg,Revocit,train
+P3129.jpg,Bislol,train
+P5483.jpg,femotol,train
+P4187.jpg,Injection,train
+P2377.jpg,Tonlino,train
+P4665.jpg,budicort,train
+P3845.jpg,Capsule,train
+P2118.jpg,Montelm,train
+P3323.jpg,Metronidazole,train
+P5283.jpg,flemex,train
+P2173.jpg,Anfree,train
+P3020.jpg,Novelin lite,train
+P3602.jpg,Fluclox,train
+P3980.jpg,Syrup,train
+P1739.jpg,BEKLO,train
+P2448.jpg,Napa one,train
+P2995.jpg,Neuro-B,train
+P3476.jpg,Ketorolac,train
+P3582.jpg,Injection,train
+P3268.jpg,Algin,train
+P5082.jpg,nexe,train
+P2904.jpg,Gestrenol,train
+P5542.jpg,texit,train
+P1252.jpg,Neurolin,train
+P4597.jpg,furoclav,train
+P1197.jpg,m-lucas 10,train
+P4031.jpg,Injection,train
+P3184.jpg,Aropen,train
+P5071.jpg,napa one,train
+P1848.jpg,mig,train
+P2444.jpg,Liprolin,train
+P5266.jpg,voltalin,train
+P2983.jpg,Zesup,train
+P3450.jpg,Omeprazole,train
+P4821.jpg,protein,train
+P5173.jpg,esmax,train
+P2502.jpg,Defalin,train
+P2987.jpg,Amitip,train
+P4098.jpg,Thyrox,train
+P4642.jpg,xinc b,train
+P2449.jpg,Rolac,train
+P3693.jpg,Injection,train
+P5487.jpg,collagen-d,train
+P5068.jpg,nexe,train
+P4621.jpg,high,train
+P1496.jpg,Prindof,train
+P3040.jpg,Flugal,train
+P1454.jpg,Rexlife,train
+P4918.jpg,omeprazole,train
+P4832.jpg,nebulization,train
+P3498.jpg,Voltalin,train
+P2734.jpg,Fexit,train
+P2245.jpg,Reef-Dx,train
+P5458.jpg,clonapex,train
+P3075.jpg,Algin,train
+P4091.jpg,Capsule,train
+P4767.jpg,cabretol cr,train
+P5537.jpg,emep,train
+P4784.jpg,nalbun 2,train
+P3509.jpg,Omeprazole,train
+P5197.jpg,nexe mups,train
+P2472.jpg,Pronex,train
+P1441.jpg,Vildamet,train
+P2749.jpg,Sedil,train
+P5374.jpg,bilaxe,train
+P3192.jpg,Napa,train
+P4078.jpg,Omeprazole,train
+P3352.jpg,Ambrox,train
+P2804.jpg,Lacto,train
+P3074.jpg,Nexum,train
+P1381.jpg,Dexter,train
+P4908.jpg,histacin,train
+P3171.jpg,Omeprazole,train
+P1813.jpg,Doxoven,train
+P2027.jpg,Algin,train
+P3439.jpg,Tab.,train
+P3158.jpg,Napa,train
+P4025.jpg,Tablet,train
+P1259.jpg,Algin,train
+P3049.jpg,Naprox,train
+P2960.jpg,Omidon,train
+P2703.jpg,Ratinol Forte,train
+P1440.jpg,Paloxi,train
+P1777.jpg,Itrahil,train
+P3269.jpg,Napa,train
+P4856.jpg,liberts,train
+P1681.jpg,Barbit,train
+P3320.jpg,Rolac,train
+P1233.jpg,ribojovef,train
+P1653.jpg,Esprazo,train
+P1345.jpg,Max Pro,train
+P1847.jpg,Prindof,train
+P5029.jpg,betaloc,train
+P4016.jpg,Tablet,train
+P2268.jpg,Fossical D,train
+P2563.jpg,Anodof,train
+P3506.jpg,Rolac,train
+P4872.jpg,voltalin,train
+P4504.jpg,fenadin,train
+P5362.jpg,nexe,train
+P2588.jpg,Pauion,train
+P4230.jpg,Histat,train
+P2545.jpg,Nexe,train
+P3895.jpg,Histacin,train
+P1971.jpg,Ribosone,train
+P1314.jpg,Tab. Algin,train
+P2594.jpg,Clonapex,train
+P3754.jpg,Capsule,train
+P2072.jpg,Escilex,train
+P3153.jpg,Tryptin,train
+P3684.jpg,CRP,train
+P2760.jpg,Montrlon,train
+P4061.jpg,Tablet,train
+P1238.jpg,xinc,train
+P1769.jpg,Syp Cortam,train
+P3002.jpg,Coralcal-D,train
+P1120.jpg,Delfian,train
+P1194.jpg,Fenadin,train
+P2887.jpg,Xyril,train
+P1589.jpg,Neurolin,train
+P4527.jpg,omeprazole,train
+P1122.jpg,Clacef,train
+P2375.jpg,Itokine,train
+P2045.jpg,Neuroxen,train
+P3728.jpg,Vancomycin,train
+P1349.jpg,xinc B,train
+P2190.jpg,Fexo,train
+P3723.jpg,CRP,train
+P1363.jpg,Tab. Aristovit-B,train
+P4079.jpg,Tablet,train
+P4795.jpg,emistat,train
+P2287.jpg,Calcor-D,train
+P5446.jpg,lactomore,train
+P5185.jpg,emep,train
+P4721.jpg,nalbun 2,train
+P4023.jpg,Telmicard,train
+P4555.jpg,tab,train
+P3696.jpg,Metronidazole,train
+P3804.jpg,Vancomycin,train
+P2656.jpg,Duracef,train
+P2735.jpg,Esomax,train
+P5427.jpg,lactomore,train
+P3457.jpg,Omeprazole,train
+P3842.jpg,Tablet,train
+P4869.jpg,napa,train
+P2442.jpg,Nexe,train
+P4582.jpg,tab,train
+P3121.jpg,Thyrox,train
+P5284.jpg,roclav,train
+P3495.jpg,Anadol,train
+P3107.jpg,Ecosprin,train
+P2893.jpg,Normens,train
+P4525.jpg,normal,train
+P2435.jpg,Dezlo,train
+P3872.jpg,Voltalin,train
+P2671.jpg,Ferix-V,train
+P5277.jpg,flurif,train
+P3605.jpg,Ceftriaxone,train
+P3775.jpg,Emistat,train
+P3928.jpg,Omeprazole,train
+P4996.jpg,diet,train
+P1746.jpg,Cap. Folzin,train
+P4847.jpg,protein,train
+P2623.jpg,Omidon,train
+P1231.jpg,Maopuotuel,train
+P3408.jpg,Algin,train
+P4772.jpg,windel plus,train
+P2296.jpg,Doxiva,train
+P5084.jpg,flubex,train
+P1353.jpg,Calboral D,train
+P1186.jpg,Arlila,train
+P5151.jpg,clavutil,train
+P2733.jpg,Fexit,train
+P3204.jpg,Indever,train
+P4416.jpg,Napa,train
+P3325.jpg,Emistat,train
+P1658.jpg,Es,train
+P3992.jpg,Diet,train
+P1246.jpg,Dexter,train
+P3265.jpg,Cotnim,train
+P2383.jpg,Beklo 10,train
+P5378.jpg,don-a,train
+P3108.jpg,Hepanor,train
+P5085.jpg,prompton,train
+P5226.jpg,fenisen,train
+P3207.jpg,Napa,train
+P1606.jpg,m-lucas 10,train
+P2785.jpg,Xiva,train
+P2343.jpg,Napa one,train
+P4219.jpg,Capsule,train
+P4773.jpg,nebulization,train
+P5146.jpg,napa one,train
+P4812.jpg,reset,train
+P4478.jpg,Fluclox,train
+P5313.jpg,myolax,train
+P2906.jpg,Calboral-D,train
+P3543.jpg,Actrapid,train
+P3930.jpg,Ceevit,train
+P2044.jpg,Biscor max,train
+P2777.jpg,Zimax,train
+P2152.jpg,Nexe-mups,train
+P2156.jpg,todef,train
+P2008.jpg,Don A,train
+P2465.jpg,Nexum Mups,train
+P3879.jpg,Axim,train
+P4703.jpg,diet,train
+P3846.jpg,Omeprazole,train
+P1485.jpg,Algin,train
+P5439.jpg,clonapex,train
+P4420.jpg,Diet,train
+P3257.jpg,Nidocard RTD,train
+P1147.jpg,Neuroxen,train
+P1595.jpg,Radiflex rafid,train
+P1647.jpg,Naprox,train
+P1849.jpg,Dexter,train
+P1175.jpg,Neuroxen,train
+P1762.jpg,calboral,train
+P1423.jpg,Defcalivo,train
+P3899.jpg,Normal,train
+P5286.jpg,rolac,train
+P2406.jpg,Esipram,train
+P3022.jpg,Esprazo,train
+P1748.jpg,Dexilend,train
+P3187.jpg,Alcef,train
+P2410.jpg,Nexe,train
+P3984.jpg,Tablet,train
+P2176.jpg,Nexe,train
+P1457.jpg,Desfviz,train
+P1167.jpg,Glymfa,train
+P4011.jpg,Omeprazole,train
+P1226.jpg,Don A,train
+P3530.jpg,Tablet,train
+P2206.jpg,Gagwol,train
+P3419.jpg,Algin,train
+P3394.jpg,Nutridex,train
+P2271.jpg,Algin,train
+P4969.jpg,nalbun 2,train
+P3429.jpg,Diabetic,train
+P3974.jpg,Meropenem,train
+P4277.jpg,Tablet,train
+P2968.jpg,Fleme max,train
+P2885.jpg,Zesup,train
+P2228.jpg,Dexilend,train
+P3100.jpg,Reset,train
+P5491.jpg,nexe,train
+P4250.jpg,Axim,train
+P3526.jpg,Anadol,train
+P1645.jpg,Algin,train
+P3413.jpg,V-plex,train
+P3825.jpg,Napa,train
+P4963.jpg,xinc b,train
+P4018.jpg,Tablet,train
+P2558.jpg,Nexe,train
+P3714.jpg,Capsule,train
+P1805.jpg,Rosuva,train
+P1726.jpg,Rosu,train
+P2619.jpg,Telfast,train
+P4902.jpg,nalbun 2,train
+P5430.jpg,voltalin,train
+P4255.jpg,Diet,train
+P5052.jpg,texit,train
+P1180.jpg,Cefotil Plus,train
+P3101.jpg,Ceftriaxone,train
+P1795.jpg,Biscor,train
+P1212.jpg,Endurex,train
+P1790.jpg,Pripmmf,train
+P4758.jpg,omeprazole,train
+P3019.jpg,Neuro-B,train
+P4399.jpg,Tablet,train
+P1401.jpg,Voligel Max,train
+P2851.jpg,G-pethidne,train
+P4789.jpg,voltalin,train
+P1480.jpg,Radiflex,train
+P2025.jpg,maxrin,train
+P4725.jpg,xinc b,train
+P3067.jpg,Calcor-D,train
+P5447.jpg,clonapex,train
+P3126.jpg,Fexofast,train
+P4845.jpg,diet,train
+P4028.jpg,Normal,train
+P4387.jpg,Injection,train
+P1884.jpg,Don A,train
+P3290.jpg,Ceftriaxone,train
+P3038.jpg,Seclo,train
+P1162.jpg,xinc B,train
+P3305.jpg,Voltalin,train
+P1325.jpg,Filwel,train
+P2603.jpg,Motigut,train
+P3232.jpg,Histacin,train
+P3726.jpg,Diet,train
+P1188.jpg,Denixil,train
+P4799.jpg,xinc b,train
+P3007.jpg,Frulac,train
+P4713.jpg,ceevit,train
+P3965.jpg,Omeprazole,train
+P4955.jpg,voltalin,train
+P4606.jpg,emistat,train
+P3364.jpg,Napa,train
+P1258.jpg,Dexter 60,train
+P4080.jpg,Fexofenadine,train
+P1920.jpg,Nufw,train
+P3313.jpg,Rolac,train
+P3260.jpg,Omeprazole,train
+P4768.jpg,t-mycin,train
+P4310.jpg,Cotson,train
+P1882.jpg,Zymef-Pro,train
+P1663.jpg,Dexlor,train
+P2145.jpg,Neruopex,train
+P4808.jpg,diet,train
+P4164.jpg,Dia-K,train
+P4686.jpg,supp,train
+P1286.jpg,Escilex,train
+P1369.jpg,Tab. Don-A,train
+P2461.jpg,Mecol,train
+P3149.jpg,Napa,train
+P1568.jpg,Deflacort,train
+P3615.jpg,Xinc,train
+P4039.jpg,Fexofast,train
+P2488.jpg,Calboral-D,train
+P3978.jpg,Syrup,train
+P3277.jpg,Omep,train
+P2459.jpg,Xolpro,train
+P3986.jpg,Omeprazole,train
+P3918.jpg,Omeprazole,train
+P1887.jpg,xyril,train
+P4627.jpg,moxibac,train
+P3282.jpg,Omeprazole,train
+P1556.jpg,Nitrocontive,train
+P3254.jpg,Voltalin,train
+P1700.jpg,Don A,train
+P4033.jpg,Tablet,train
+P4976.jpg,ceevit,train
+P4411.jpg,Rolac,train
+P4099.jpg,Tablet,train
+P4507.jpg,tab,train
+P3947.jpg,Diet,train
+P5392.jpg,novotril,train
+P3581.jpg,Injection,train
+P2980.jpg,Montene,train
+P1886.jpg,Combicid,train
+P4170.jpg,Rolac,train
+P1509.jpg,Calboral D,train
+P1356.jpg,Prindof,train
+P2204.jpg,Don- A,train
+P3116.jpg,Lumona 10mg,train
+P1388.jpg,Tb. Torax,train
+P4510.jpg,linatab,train
+P1894.jpg,Bilan,train
+P3297.jpg,Omeprazole,train
+P1559.jpg,m-lucas 10,train
+P1797.jpg,mig,train
+P1370.jpg,Tab. Cefotil,train
+P3334.jpg,Hastaol,train
+P2704.jpg,Texit,train
+P4276.jpg,Diabetic,train
+P3274.jpg,Xinc B,train
+P4553.jpg,tab,train
+P3213.jpg,Cefaxine,train
+P2955.jpg,Fenix-V,train
+P1609.jpg,vergun,train
+P2006.jpg,Nexum mups 20,train
+P1570.jpg,Neuroxen,train
+P2599.jpg,Calboral Dx,train
+P1840.jpg,Anfrocef,train
+P4987.jpg,nalbun 2,train
+P1170.jpg,Denixil,train
+P3180.jpg,Ruotinl,train
+P3033.jpg,Calcor-D,train
+P5149.jpg,valix CR,train
+P4282.jpg,Omep,train
+P4289.jpg,Tablet,train
+P2295.jpg,Montene,train
+P1202.jpg,Escilex,train
+P4663.jpg,hici,train
+P5023.jpg,nexe mups,train
+P3857.jpg,Napa,train
+P5089.jpg,amilin,train
+P4177.jpg,Emep,train
+P4227.jpg,Capsule,train
+P2590.jpg,Flux,train
+P3951.jpg,Paracetamol,train
+P3025.jpg,Bredicon,train
+P2799.jpg,Top,train
+P3889.jpg,Rolac,train
+P3132.jpg,Traxyl,train
+P1597.jpg,Arth ATS,train
+P1639.jpg,Dekalin,train
+P4003.jpg,Syrup,train
+P1525.jpg,Hemorif,train
+P1505.jpg,Dexter,train
+P5038.jpg,nexe,train
+P5096.jpg,ointment,train
+P3284.jpg,Ceftriaxone,train
+P2764.jpg,Nexe,train
+P5480.jpg,nintoin sr,train
+P1812.jpg,m-lucas,train
+P5053.jpg,alafix,train
+P4007.jpg,Drop,train
+P2369.jpg,Elodep 5,train
+P1182.jpg,Nufw,train
+P4486.jpg,fenadin,train
+P1977.jpg,Nexum mups,train
+P5396.jpg,actilac,train
+P5115.jpg,nerrion,train
+P2391.jpg,Microcef,train
+P1344.jpg,replastw,train
+P3326.jpg,Voltalin,train
+P4269.jpg,Fixal,train
+P1494.jpg,Neuroxen,train
+P2956.jpg,Esprazo,train
+P5222.jpg,voltalin,train
+P4323.jpg,Tablet,train
+P5484.jpg,hpr ds,train
+P5273.jpg,gascon,train
+P4455.jpg,Ceftriaxone,train
+P4446.jpg,Bizoran,train
+P1921.jpg,Microgest,train
+P4004.jpg,Napa,train
+P1126.jpg,Dexter 60,train
+P3630.jpg,Diet,train
+P3076.jpg,Neuro-B,train
+P2970.jpg,Lerozol,train
+P1832.jpg,uliv,train
+P1376.jpg,Emlidus,train
+P4063.jpg,Biscor,train
+P2747.jpg,Esmax,train
+P1510.jpg,Dexter 30,train
+P5062.jpg,nexe,train
+P4752.jpg,voltalin,train
+P2711.jpg,Omidon,train
+P4089.jpg,Tablet,train
+P2050.jpg,Calboral Dx,train
+P3932.jpg,Torex,train
+P4936.jpg,filmet,train
+P3641.jpg,CBC,train
+P3168.jpg,Metro,train
+P4993.jpg,ceevit,train
+P2352.jpg,K2cal,train
+P4349.jpg,Tablet,train
+P4139.jpg,Tablet,train
+P3682.jpg,CBC,train
+P3078.jpg,Maxima,train
+P4909.jpg,o2 inhalation,train
+P1863.jpg,Don A,train
+P1160.jpg,Escilex,train
+P1994.jpg,Cefotil Plus,train
+P3912.jpg,Tablet,train
+P1661.jpg,zimax,train
+P4382.jpg,Revert,train
+P4521.jpg,tofen,train
+P3878.jpg,Maxpro,train
+P5045.jpg,coral rd,train
+P5176.jpg,fexocon,train
+P3856.jpg,Amikacin,train
+P2501.jpg,Nexe,train
+P2272.jpg,Cef-B,train
+P2157.jpg,Knee joints,train
+P1493.jpg,Nabumef,train
+P1791.jpg,m-lucas,train
+P4613.jpg,tab,train
+P4152.jpg,Cefixime,train
+P1478.jpg,Bisoren,train
+P2093.jpg,Fusid Plus,train
+P3964.jpg,Ketorolac,train
+P3916.jpg,Tablet,train
+P2483.jpg,Bron Gel,train
+P2162.jpg,Tryptin,train
+P4151.jpg,Napa,train
+P1592.jpg,Dexter 60,train
+P3836.jpg,Xinc,train
+P4463.jpg,Unatin,train
+P4771.jpg,mucolyt,train
+P2526.jpg,Montair,train
+P4718.jpg,hansol,train
+P5030.jpg,nexe,train
+P5290.jpg,temo,train
+P2679.jpg,Fixgut,train
+P4509.jpg,tab,train
+P2385.jpg,DDR 30,train
+P3226.jpg,Denoxidov,train
+P4607.jpg,inj,train
+P4646.jpg,diet,train
+P2685.jpg,Esotil,train
+P5269.jpg,liquid,train
+P2379.jpg,Zo-mups,train
+P2831.jpg,Fexo,train
+P2381.jpg,Clavutil,train
+P5409.jpg,clonapex,train
+P5425.jpg,omidon,train
+P4417.jpg,Xinc B,train
+P4066.jpg,Tablet,train
+P1199.jpg,Zymet,train
+P2299.jpg,Neuro-B,train
+P1938.jpg,Ralripus,train
+P2984.jpg,Esprazo,train
+P3353.jpg,Fexo,train
+P3852.jpg,Napa,train
+P1808.jpg,mig,train
+P5189.jpg,liquid,train
+P3237.jpg,Glyset vita,train
+P1254.jpg,Cora Dx vitr,train
+P2267.jpg,Becobion,train
+P2059.jpg,Neuroxen,train
+P2054.jpg,Delfrz,train
+P1948.jpg,Algin,train
+P4614.jpg,ceevit,train
+P5133.jpg,becobion,train
+P2661.jpg,Spilac,train
+P2342.jpg,Clavutil,train
+P1626.jpg,Nuvifer,train
+P5554.jpg,texit,train
+P3528.jpg,Hemofix,train
+P3128.jpg,Thyrox,train
+P3567.jpg,Flucloxacillin,train
+P4205.jpg,Ceftriaxone,train
+P3090.jpg,Neuro-B,train
+P2514.jpg,PG,train
+P2020.jpg,Dophylline,train
+P1953.jpg,Empofi,train
+P1577.jpg,Rosu,train
+P3656.jpg,Omeprazole,train
+P2815.jpg,Calcor-D,train
+P5257.jpg,esmax,train
+P4843.jpg,vasco,train
+P5241.jpg,fixgut,train
+P5180.jpg,torax,train
+P1776.jpg,Deflacort,train
+P1293.jpg,Dexter,train
+P4656.jpg,emistat,train
+P4330.jpg,Sidobac,train
+P1158.jpg,Calboral,train
+P4736.jpg,nalbun 2,train
+P3013.jpg,D-Rise,train
+P1837.jpg,Estes,train
+P1210.jpg,Ubi Core,train
+P3347.jpg,Metronidazole,train
+P2333.jpg,Fossical D,train
+P4056.jpg,Injection,train
+P5112.jpg,deflaxen,train
+P2942.jpg,Calboral D,train
+P4620.jpg,protein,train
+P4456.jpg,Omeprazole,train
+P4274.jpg,Abasaglar,train
+P2959.jpg,Microgest,train
+P2282.jpg,Fenix-V,train
+P2454.jpg,Rosetor,train
+P1337.jpg,Tab. Menoral,train
+P4532.jpg,Cefuroxime,train
+P1632.jpg,Naprox,train
+P2811.jpg,Cefaclav,train
+P1621.jpg,Calboral Dx,train
+P5119.jpg,emixef,train
+P2988.jpg,Othera,train
+P2518.jpg,Calcor-D,train
+P2649.jpg,Moxigram,train
+P4853.jpg,high,train
+P3519.jpg,Diabetic,train
+P5376.jpg,nexe,train
+P4369.jpg,Rolac,train
+P3208.jpg,Omeprazole,train
+P2670.jpg,Nexe,train
+P2345.jpg,Fexo 120,train
+P3814.jpg,Avolac,train
+P3975.jpg,Metronidazole,train
+P4126.jpg,Thyrox,train
+P2546.jpg,Baumax,train
+P3350.jpg,Napa,train
+P5192.jpg,premac,train
+P2807.jpg,Sekorin,train
+P2324.jpg,Nexum,train
+P2672.jpg,Top,train
+P4434.jpg,Normal,train
+P5182.jpg,lactomore,train
+P4093.jpg,Tablet,train
+P3672.jpg,Diet,train
+P2079.jpg,Reelife,train
+P4278.jpg,Demoxiclav,train
+P4213.jpg,Omeprazole,train
+P3768.jpg,Nebulization,train
+P1874.jpg,Denixil 0.5,train
+P3838.jpg,Napa,train
+P5048.jpg,rotalac,train
+P1355.jpg,Calboral Dx,train
+P1856.jpg,Zollium,train
+P2367.jpg,Keto,train
+P5365.jpg,don-a,train
+P2283.jpg,Esprazo,train
+P1757.jpg,Dexter,train
+P5229.jpg,pase,train
+P3578.jpg,Napa,train
+P4115.jpg,Tablet,train
+P2337.jpg,Beklo,train
+P2192.jpg,Ebastin,train
+P4898.jpg,emistat,train
+P3288.jpg,Vergon,train
+P2189.jpg,Voligel.Max,train
+P3749.jpg,Normal,train
+P2294.jpg,Furocef,train
+P4355.jpg,Diet,train
+P4770.jpg,drop,train
+P4689.jpg,o2 inhalation,train
+P2622.jpg,Algend,train
+P4071.jpg,Diet,train
+P4128.jpg,Normal,train
+P4229.jpg,Tablet,train
+P5113.jpg,vonocab,train
+P5329.jpg,texit,train
+P4273.jpg,Actrapid,train
+P2010.jpg,m-lucas,train
+P1264.jpg,Texfro max,train
+P2520.jpg,Esobest Mups,train
+P4711.jpg,xinc b,train
+P1975.jpg,Algin,train
+P4769.jpg,ointment,train
+P4589.jpg,tab,train
+P3915.jpg,Fluclox,train
+P1841.jpg,Dexter,train
+P2951.jpg,Algin,train
+P3635.jpg,Nifin SR,train
+P1385.jpg,Calboral-D,train
+P1195.jpg,Dexter,train
+P5444.jpg,fixgut,train
+P3625.jpg,Syrup,train
+P1516.jpg,Dexter 60,train
+P5234.jpg,torax,train
+P3357.jpg,Napa,train
+P4223.jpg,Tablet,train
+P5434.jpg,torax,train
+P1517.jpg,Neurolin 25,train
+P2495.jpg,Defalin,train
+P5156.jpg,esonix,train
+P3035.jpg,Anitip,train
+P1718.jpg,cap. Esprazo,train
+P3241.jpg,Anadol,train
+P5086.jpg,domin,train
+P2426.jpg,Fasopen,train
+P2953.jpg,Barbit,train
+P1998.jpg,Dexter,train
+P4047.jpg,DDR,train
+P3397.jpg,Fatisol,train
+P3459.jpg,Napa,train
+P2678.jpg,Rivotril,train
+P4900.jpg,ceevit,train
+P4574.jpg,inj,train
+P4985.jpg,xinc b,train
+P1156.jpg,Nabumet,train
+P4941.jpg,vasco,train
+P5282.jpg,roclav,train
+P3843.jpg,Tablet,train
+P5207.jpg,nexe,train
+P3275.jpg,Nacl,train
+P2134.jpg,Asthma,train
+P2103.jpg,Sperm Core,train
+P2701.jpg,Ceevit,train
+P2249.jpg,Nexum,train
+P4894.jpg,high,train
+P3919.jpg,Tablet,train
+P3372.jpg,Anadol,train
+P4100.jpg,Bislol,train
+P3637.jpg,Injection,train
+P3024.jpg,Neuro-B,train
+P4599.jpg,magni,train
+P1799.jpg,Dexter,train
+P3941.jpg,Napa,train
+P4201.jpg,Tablet,train
+P4481.jpg,tab,train
+P1852.jpg,Xinc B,train
+P4625.jpg,ceftazidime,train
+P4581.jpg,xinc b,train
+P1533.jpg,Zolhivm 5,train
+P4279.jpg,Tablet,train
+P2646.jpg,Flubex,train
+P2780.jpg,Alcef,train
+P4706.jpg,clindacin,train
+P1950.jpg,plaqriw plus,train
+P4400.jpg,Rolac,train
+P5108.jpg,5% dns,train
+P1740.jpg,Uful Dx,train
+P1235.jpg,Bislol 5,train
+P1538.jpg,Dexter 60,train
+P4202.jpg,Napa,train
+P2755.jpg,Tory,train
+P4150.jpg,Tablet,train
+P5508.jpg,flux,train
+P3785.jpg,Histacin,train
+P5532.jpg,efodio,train
+P1209.jpg,Sperm Core,train
+P4029.jpg,Ceftriaxone,train
+P5289.jpg,asynta,train
+P3214.jpg,Ayim,train
+P1877.jpg,Cildip,train
+P3679.jpg,CBC,train
+P4457.jpg,Voltalin,train
+P5103.jpg,corox,train
+P4506.jpg,lindac,train
+P2761.jpg,E-cap,train
+P1128.jpg,Paloxi,train
+P3577.jpg,Syrup,train
+P1405.jpg,Tab. Xinc-B,train
+P5463.jpg,myolax,train
+P2193.jpg,Amlrocaf,train
+P5047.jpg,texit,train
+P2318.jpg,Nexum,train
+P2570.jpg,Raditil,train
+P4782.jpg,meropen,train
+P5040.jpg,monas,train
+P5441.jpg,supp,train
+P5438.jpg,beklo,train
+P4632.jpg,inj,train
+P3871.jpg,Tablet,train
+P5363.jpg,ratinol,train
+P5134.jpg,voxbone,train
+P2698.jpg,Filmet,train
+P3560.jpg,Syrup,train
+P4880.jpg,budicort,train
+P3870.jpg,Capsule,train
+P5260.jpg,lansomax,train
+P2819.jpg,Geslon,train
+P1976.jpg,Asynta max,train
+P4680.jpg,xinc b,train
+P3340.jpg,Metronidazole,train
+P2021.jpg,Telfro max,train
+P5193.jpg,migo,train
+P1618.jpg,Arth An,train
+P3438.jpg,Algin,train
+P2914.jpg,Neuro-B,train
+P1456.jpg,Sperm Core,train
+P3972.jpg,Diet,train
+P4220.jpg,Omeprazole,train
+P1637.jpg,Dexilend,train
+P5210.jpg,vergon,train
+P2478.jpg,Clavutil,train
+P2141.jpg,Nexum-mups,train
+P3949.jpg,Tablet,train
+P2762.jpg,Coralex DX,train
+P3622.jpg,Injection,train
+P4864.jpg,meropenem,train
+P3942.jpg,Tablet,train
+P5111.jpg,bilaxe,train
+P4427.jpg,Montelukast,train
+P4384.jpg,Stemetil,train
+P5255.jpg,nexe,train
+P3202.jpg,Autazol,train
+P5475.jpg,napa one,train
+P2766.jpg,Microcef,train
+P3612.jpg,Injection,train
+P3398.jpg,Meropenem,train
+P4092.jpg,Omeprazole,train
+P4192.jpg,Renova,train
+P3273.jpg,Ceevit,train
+P4251.jpg,Rolac,train
+P5340.jpg,microcef,train
+P5179.jpg,pronex mups,train
+P4489.jpg,diet,train
+P3877.jpg,Tablet,train
+P4640.jpg,tab,train
+P2810.jpg,Myolax,train
+P4280.jpg,Fixcel,train
+P3427.jpg,Anadol,train
+P1703.jpg,Escilex,train
+P2600.jpg,Cap. zif,train
+P5204.jpg,nexe,train
+P4476.jpg,fenadin,train
+P4806.jpg,emistat,train
+P1682.jpg,Tb. Mccol,train
+P3982.jpg,Injection,train
+P1634.jpg,Flugal,train
+P2208.jpg,Nexum Mups,train
+P2795.jpg,Efedio,train
+P2138.jpg,Merdir,train
+P3063.jpg,Fenix-V,train
+P2277.jpg,Cetinol forte,train
+P3971.jpg,Normal,train
+P1237.jpg,Don A,train
+P1864.jpg,Nabumet,train
+P5408.jpg,revesf,train
+P4809.jpg,liberts,train
+P1955.jpg,Endurex,train
+P1240.jpg,Cfe Maxfee,train
+P5383.jpg,calboral,train
+P5351.jpg,alafix,train
+P1759.jpg,Greenox,train
+P2117.jpg,Doximev,train
+P2002.jpg,xinc B,train
+P1121.jpg,uliv,train
+P4184.jpg,Hartman,train
+P4257.jpg,Tablet,train
+P3793.jpg,Kacin,train
+P3624.jpg,Follison,train
+P4988.jpg,emistat,train
+P2847.jpg,Specbac,train
+P2275.jpg,Calboral-D,train
+P4394.jpg,Capsule,train
+P1697.jpg,Inxo-A,train
+P4903.jpg,emistat,train
+P4870.jpg,xinc,train
+P5280.jpg,indo,train
+P1978.jpg,Vildamet,train
+P3114.jpg,Fexofenadine,train
+P3907.jpg,Napa,train
+P2293.jpg,Calcor-D,train
+P2097.jpg,Nameton,train
+P3834.jpg,Syrup,train
+P4981.jpg,metro,train
+P3501.jpg,Inj.,train
+P5249.jpg,nexe,train
+P5265.jpg,clonapex,train
+P4083.jpg,Lumona,train
+P1646.jpg,Derolon,train
+P3588.jpg,Diet,train
+P2973.jpg,Rex,train
+P1659.jpg,Esprazo,train
+P3939.jpg,Normal,train
+P4308.jpg,Maxpro,train
+P1908.jpg,Lifanta,train
+P5191.jpg,solupred,train
+P2539.jpg,Texit,train
+P3670.jpg,Syrup,train
+P1275.jpg,Escilex 5,train
+P4142.jpg,Capsule,train
+P2818.jpg,Neuro-B,train
+P4034.jpg,Tablet,train
+P5531.jpg,torax,train
+P4997.jpg,osec,train
+P3866.jpg,Trizon,train
+P3027.jpg,Neuro-B,train
+P1692.jpg,mig,train
+P2948.jpg,Amitip,train
+P3197.jpg,Xinc-B,train
+P1248.jpg,Don-A,train
+P4528.jpg,Fexofast,train
+P4460.jpg,Diabetic,train
+P5565.jpg,texit,train
+P4108.jpg,Omeprazole,train
+P2106.jpg,Nexe,train
+P3433.jpg,Lantus,train
+P1311.jpg,cap. Folzin,train
+P2266.jpg,Rabe,train
+P1823.jpg,Denixil,train
+P5384.jpg,dextac,train
+P1729.jpg,Ubi Core,train
+P1422.jpg,Alfane,train
+P4554.jpg,vitabion,train
+P5421.jpg,afix,train
+P2187.jpg,Coragen-D,train
+P3698.jpg,Fimoxyl,train
+P5573.jpg,roclav,train
+P2196.jpg,Ubi Core,train
+P3657.jpg,Cotson,train
+P3338.jpg,Duralax,train
+P2372.jpg,Dueblock 5,train
+P1134.jpg,Calboral DX,train
+P4253.jpg,Seclo,train
+P1939.jpg,Myolax,train
+P4200.jpg,Ceevit,train
+P2085.jpg,Fusid Plus,train
+P1346.jpg,Flugal,train
+P4487.jpg,supp,train
+P3618.jpg,Capsule,train
+P1685.jpg,Esotid Mups(zx),train
+P4570.jpg,cefazid,train
+P2825.jpg,Angilock,train
+P2172.jpg,Tiginor,train
+P4580.jpg,tab,train
+P2080.jpg,unbery,train
+P3868.jpg,Rolac,train
+P5493.jpg,algin,train
+P2346.jpg,Valic CR,train
+P2657.jpg,Nexe,train
+P5121.jpg,emep,train
+P2430.jpg,Toradolin,train
+P1281.jpg,Zymet Pro,train
+P5201.jpg,axon,train
+P2082.jpg,Lubilax,train
+P4925.jpg,nebulization,train
+P4367.jpg,Omep,train
+P4002.jpg,Flux,train
+P4911.jpg,budicort,train
+P4094.jpg,Fexofast,train
+P3333.jpg,Voltalin,train
+P1218.jpg,Norium,train
+P3690.jpg,Drop,train
+P4316.jpg,Tablet,train
+P1374.jpg,Denixil,train
+P5057.jpg,vasco,train
+P5333.jpg,napa,train
+P2575.jpg,Napa Extend,train
+P2779.jpg,Texit,train
+P5125.jpg,lactomore,train
+P2828.jpg,Clofenal,train
+P4324.jpg,Napa,train
+P2281.jpg,Calcor-D,train
+P3388.jpg,Mesacol,train
+P2813.jpg,Nexe,train
+P4303.jpg,Ceevit,train
+P3188.jpg,Ceevit,train
+P5224.jpg,esoral,train
+P4241.jpg,Tablet,train
+P4857.jpg,napa,train
+P3181.jpg,Glasin,train
+P4777.jpg,diet,train
+P5512.jpg,fixgut,train
+P1747.jpg,Tab. Calbo,train
+P1383.jpg,Tb. N- Max,train
+P4502.jpg,tab,train
+P5195.jpg,voxbone,train
+P2934.jpg,Fenix-V,train
+P5571.jpg,ponsal,train
+P3518.jpg,Actrapid,train
+P3091.jpg,Calcor-D,train
+P4109.jpg,Tablet,train
+P1610.jpg,Zollium 0.5,train
+P2975.jpg,DDR,train
+P2866.jpg,Amitip,train
+P4044.jpg,Tablet,train
+P4352.jpg,Supp.,train
+P1267.jpg,Neuroxen,train
+P3118.jpg,Omeprazole,train
+P2499.jpg,Pronex,train
+P3944.jpg,Fexofenadine,train
+P1783.jpg,Syp Asyntamax,train
+P2926.jpg,Amitip,train
+P3644.jpg,Diet,train
+P4531.jpg,antazol,train
+P2274.jpg,Nexum,train
+P4405.jpg,Ceftriaxone,train
+P1731.jpg,Endurex,train
+P4716.jpg,high,train
+P3062.jpg,Anitip,train
+P1318.jpg,Tab. Menoral,train
+P4064.jpg,Tablet,train
+P3460.jpg,Tab:,train
+P1890.jpg,m-lucas,train
+P5352.jpg,docopa,train
+P4388.jpg,Napa,train
+P1323.jpg,Tab. Don A,train
+P4644.jpg,nalepsin,train
+P2865.jpg,Fentizol,train
+P3910.jpg,Fluclox,train
+P2839.jpg,Beconal,train
+P4608.jpg,nalbun,train
+P1979.jpg,Emetid,train
+P5231.jpg,liquid,train
+P3292.jpg,Omeprazole,train
+P1822.jpg,Dexter,train
+P5529.jpg,liquid,train
+P4132.jpg,Diet,train
+P4830.jpg,histal,train
+P2767.jpg,Phylopen-Ds,train
+P4591.jpg,tab,train
+P4715.jpg,voltalin,train
+P2421.jpg,Luminus,train
+P2985.jpg,Don-A,train
+P4897.jpg,nalbun 2,train
+P4437.jpg,Capsule,train
+P5499.jpg,nexe,train
+P4877.jpg,xinc b,train
+P4579.jpg,ceevit,train
+P3130.jpg,Bizoran,train
+P1787.jpg,Rofip,train
+P4882.jpg,renova,train
+P1833.jpg,Dexter,train
+P2412.jpg,Motigut,train
+P3808.jpg,Syrup,train
+P5163.jpg,texit,train
+P2436.jpg,Afix,train
+P3370.jpg,Omeprazole,train
+P4435.jpg,Inf.,train
+P3170.jpg,Ketorolac,train
+P2659.jpg,Rolac,train
+P2794.jpg,Voltalin,train
+P5517.jpg,diet,train
+P5535.jpg,voltalin,train
+P4761.jpg,napa,train
+P3826.jpg,Injection,train
+P4193.jpg,Alcet,train
+P2727.jpg,Ofmox,train
+P3862.jpg,Avolac,train
+P3758.jpg,Omeprazole,train
+P4290.jpg,Histacin,train
+P4447.jpg,Ceftriaxone,train
+P2854.jpg,Tory,train
+P2186.jpg,Deflacort 6,train
+P4375.jpg,Capsule,train
+P2809.jpg,Nexe,train
+P2889.jpg,Cyclorox,train
+P5325.jpg,tofen,train
+P1686.jpg,Neuro-B,train
+P3923.jpg,Omep,train
+P1989.jpg,Nufw,train
+P2614.jpg,Ace Power,train
+P1327.jpg,Dexter,train
+P1996.jpg,Greenox,train
+P1624.jpg,Nexum,train
+P2154.jpg,Synogen,train
+P4974.jpg,tab,train
+P3823.jpg,Proliv,train
+P2700.jpg,Clonapex,train
+P3906.jpg,Tablet,train
+P3864.jpg,Napa,train
+P1928.jpg,Zymef,train
+P4779.jpg,protein,train
+P3587.jpg,Napa,train
+P4237.jpg,Tablet,train
+P1321.jpg,cap. Maxpro,train
+P4232.jpg,Voltalin,train
+P3411.jpg,Emistat,train
+P4695.jpg,napa,train
+P1512.jpg,m-lucas 10,train
+P2625.jpg,Unomax,train
+P3828.jpg,Omeprazole,train
+P3159.jpg,Cefixim,train
+P3701.jpg,Tablet,train
+P1184.jpg,Flucloxin,train
+P5018.jpg,nexe mups,train
+P3194.jpg,Napa,train
+P1614.jpg,TAB. OUOCM-D,train
+P1500.jpg,vurocare S R,train
+P5127.jpg,voltalin,train
+P2203.jpg,Nexum,train
+P2004.jpg,Algin,train
+P1458.jpg,Escilex 5,train
+P2142.jpg,Tryptin,train
+P2405.jpg,Indevex,train
+P4932.jpg,supp,train
+P4475.jpg,tab,train
+P2121.jpg,Xrlpro,train
+P3113.jpg,Omeprazole,train
+P5431.jpg,cefotil plus,train
+P1282.jpg,Algin,train
+P2630.jpg,Plagrin,train
+P4977.jpg,xinc b,train
+P3746.jpg,Iracet,train
+P4595.jpg,actrapid,train
+P2147.jpg,Frenxil,train
+P4206.jpg,Tablet,train
+P5077.jpg,napa one,train
+P2715.jpg,Actilac,train
+P3087.jpg,Zesup,train
+P4285.jpg,Tablet,train
+P1154.jpg,Reelife,train
+P5148.jpg,fexo,train
+P1899.jpg,Rosu,train
+P3689.jpg,Napa,train
+P2608.jpg,Esotid,train
+P2493.jpg,Neuro-B,train
+P3745.jpg,Injection,train
+P3957.jpg,Normal,train
+P3173.jpg,M.kant,train
+P1362.jpg,Peli. Derolon,train
+P3193.jpg,Trevox,train
+P3496.jpg,Omeprazole,train
+P1723.jpg,Ecosprin Plus,train
+P3568.jpg,Injection,train
+P4021.jpg,Cortan,train
+P1770.jpg,Syp Deslor,train
+P5024.jpg,clarin,train
+P4690.jpg,high,train
+P4335.jpg,Napa,train
+P2658.jpg,Flux,train
+P2397.jpg,Zo-mups,train
+P3031.jpg,Ace,train
+P4138.jpg,Napa,train
+P3867.jpg,Fluclox,train
+P1310.jpg,Tab. Deap,train
+P2938.jpg,Neuro-B,train
+P2101.jpg,Algin,train
+P3880.jpg,Rolac,train
+P3179.jpg,Bilozin,train
+P3691.jpg,Diet,train
+P2209.jpg,Fenix-V,train
+P1596.jpg,Arth,train
+P4037.jpg,Omidon,train
+P5251.jpg,todol,train
+P4519.jpg,cetaclav,train
+P2311.jpg,Montene,train
+P3566.jpg,Injection,train
+P3524.jpg,Omeprazole,train
+P1893.jpg,Neuroxen,train
+P2817.jpg,Don-A,train
+P1251.jpg,Reconil,train
+P4052.jpg,Syrup,train
+P4304.jpg,Voltalin,train
+P4578.jpg,tab,train
+P5560.jpg,domin,train
+P1588.jpg,Emezrd,train
+P4225.jpg,Tablet,train
+P4906.jpg,ceevit,train
+P1986.jpg,Napa,train
+P2578.jpg,Indo,val
+P3247.jpg,Tiginor,val
+P3053.jpg,Meffo,val
+P5309.jpg,rolac,val
+P1255.jpg,Suzyme,val
+P5343.jpg,n-max,val
+P3753.jpg,Folison,val
+P2201.jpg,Calcor-D,val
+P1585.jpg,Escilex 5,val
+P2618.jpg,Napa,val
+P1931.jpg,Avolac,val
+P5256.jpg,nexe,val
+P3733.jpg,Napa,val
+P5099.jpg,dexnaaf,val
+P1429.jpg,Max Pro,val
+P3147.jpg,Nurnal,val
+P2899.jpg,Ferix-v,val
+P4700.jpg,meropenem,val
+P1707.jpg,Terbia,val
+P3217.jpg,Maxpro,val
+P1373.jpg,Biscor max,val
+P2835.jpg,Nexum,val
+P4960.jpg,napa,val
+P2314.jpg,Omidon,val
+P4379.jpg,Voltalin,val
+P2803.jpg,Spilac,val
+P2528.jpg,Phylopen,val
+P2075.jpg,Gaviflux,val
+P2673.jpg,Napa One,val
+P1551.jpg,Bisoren 5,val
+P5066.jpg,visnon,val
+P3464.jpg,tab.,val
+P1497.jpg,Dexter 60,val
+P3772.jpg,Drop,val
+P3383.jpg,Omeprazole,val
+P3569.jpg,Emistat,val
+P1418.jpg,TPC,val
+P1411.jpg,Neso,val
+P1673.jpg,Eyium,val
+P3608.jpg,Napa,val
+P2606.jpg,Povital,val
+P2474.jpg,Baemax,val
+P1419.jpg,Nabu pain,val
+P1794.jpg,Domin,val
+P4275.jpg,Diet,val
+P4615.jpg,tab,val
+P5129.jpg,fixocard,val
+P1721.jpg,Gerfon,val
+P4010.jpg,Fexo,val
+P5114.jpg,kinate,val
+P2486.jpg,Nexe,val
+P4451.jpg,Ketorolac,val
+P5372.jpg,esohil,val
+P5228.jpg,nexe mups,val
+P4488.jpg,voltalin,val
+P1600.jpg,Calboral Dx,val
+P1171.jpg,vildamet,val
+P4075.jpg,Tablet,val
+P5296.jpg,apuldon,val
+P2629.jpg,Navilum,val
+P5440.jpg,voltalin,val
+P4824.jpg,omeprazole,val
+P2014.jpg,Fenadin,val
+P1300.jpg,Tab.calboral,val
+P1749.jpg,viscxywgxne,val
+P3795.jpg,Injection,val
+P1719.jpg,Algin 50mg,val
+P3402.jpg,Ambrox,val
+P5338.jpg,microcef,val
+P5012.jpg,ceevit,val
+P2635.jpg,Eggcot,val
+P1652.jpg,Calcor-D,val
+P2742.jpg,Biloxe,val
+P1929.jpg,Algin,val
+P3410.jpg,Napa,val
+P1608.jpg,Norium,val
+P3086.jpg,Calboral-D,val
+P4191.jpg,Emep,val
+P3511.jpg,Rolac,val
+P3854.jpg,Injection,val
+P4995.jpg,amdoral,val
+P4248.jpg,Cefuroxime,val
+P2244.jpg,Xyflo,val
+P3166.jpg,Dimex,val
+P3888.jpg,Flamex,val
+P4518.jpg,diet,val
+P3267.jpg,Tnaxyl,val
+P3586.jpg,Napa,val
+P2586.jpg,Rolac,val
+P1253.jpg,Dexter.60,val
+P4140.jpg,Napa,val
+P3452.jpg,Omidon,val
+P3996.jpg,RBS,val
+P3573.jpg,Napa,val
+P3883.jpg,Fluclox,val
+P1135.jpg,Don A,val
+P3318.jpg,Omeprazole,val
+P2556.jpg,Profinex,val
+P2751.jpg,Flenex Dew,val
+P5420.jpg,voltalin,val
+P1579.jpg,Dexter,val
+P5168.jpg,napa,val
+P1926.jpg,pregmo,val
+P4737.jpg,xinc b,val
+P3953.jpg,Capsule,val
+P3005.jpg,Othera,val
+P5292.jpg,montelon,val
+P4705.jpg,ceftazidime,val
+P5183.jpg,fuclav,val
+P4070.jpg,Tablet,val
+P4649.jpg,diet,val
+P5337.jpg,napa,val
+P2235.jpg,Norestin,val
+P4573.jpg,nalbun,val
+P4748.jpg,omeprazole,val
+P4895.jpg,protein,val
+P2390.jpg,Purisal,val
+P3926.jpg,Histacin,val
+P4720.jpg,ceftazidime,val
+P3628.jpg,Cefuroxime,val
+P3821.jpg,Omeprazole,val
+P1492.jpg,Don A,val
+P4967.jpg,ceftriaxone,val
+P2978.jpg,Tofen,val
+P2627.jpg,Pantonix,val
+P4945.jpg,histacin,val
+P1272.jpg,Nufw,val
+P5301.jpg,texit,val
+P5268.jpg,diet,val
+P4811.jpg,clindacin,val
+P4398.jpg,Tablet,val
+P2940.jpg,Cef-3,val
+P2243.jpg,Neuro-B,val
+P3851.jpg,Lasix,val
+P1417.jpg,Beklo,val
+P4491.jpg,diabetic,val
+P4222.jpg,Normal,val
+P2392.jpg,Nexe mups,val
+P4226.jpg,Napa,val
+P3731.jpg,Syrup,val
+P1213.jpg,Estes,val
+P2964.jpg,Furocef,val
+P1536.jpg,Gabastar,val
+P2765.jpg,Rolac,val
+P1436.jpg,HPR DS,val
+P1750.jpg,Neuro-B,val
+P4127.jpg,Bislol,val
+P5465.jpg,premac,val
+P1560.jpg,Doxoven,val
+P1844.jpg,Empofi,val
+P5167.jpg,esmax,val
+P1230.jpg,ostalal Cex,val
+P5208.jpg,nexe,val
+P4445.jpg,Tablet,val
+P4118.jpg,Bizoran,val
+P2316.jpg,Calboral-D,val
+P1395.jpg,D-cop,val
+P1537.jpg,Zit A,val
+P2736.jpg,Voltalin -D,val
+P1241.jpg,Delcalen,val
+P2902.jpg,Montene,val
+P5504.jpg,nexe,val
+P3884.jpg,Rolac,val
+P2662.jpg,Lacto,val
+P2617.jpg,Profenid Gell,val
+P5323.jpg,flamyd,val
+P1508.jpg,Neuroxen,val
+P3747.jpg,Emistat,val
+P3249.jpg,Meropenem,val
+P1684.jpg,Indever f,val
+P3739.jpg,Syrup,val
+P4838.jpg,omep,val
+P1997.jpg,Estes,val
+P3319.jpg,Emistat,val
+P4804.jpg,vasco,val
+P5455.jpg,ceevit,val
+P3934.jpg,Omeprazole,val
+P2022.jpg,Biscor,val
+P1677.jpg,Algin,val
+P5543.jpg,tofen,val
+P5271.jpg,nexe mups,val
+P3802.jpg,Injection,val
+P1265.jpg,Biscor,val
+P5239.jpg,novonil,val
+P1296.jpg,Tab. Aristovit-B,val
+P4516.jpg,tal,val
+P2632.jpg,Paloven,val
+P2389.jpg,Zo-mups,val
+P3434.jpg,Meropenem,val
+P3039.jpg,Algin,val
+P4461.jpg,Ceftriaxone,val
+P1815.jpg,Bilan,val
+P3451.jpg,Tab.,val
+P1666.jpg,Dexilend,val
+P2344.jpg,Norium 10,val
+P3827.jpg,Traxyl,val
+P4077.jpg,Capsule,val
+P3948.jpg,Normal,val
+P1439.jpg,Faropen,val
+P3023.jpg,Flugal,val
+P5190.jpg,ornopain,val
+P5245.jpg,nexe mups,val
+P5297.jpg,etorac,val
+P5358.jpg,ostocal,val
+P5389.jpg,napa,val
+P3958.jpg,Neptor,val
+P2504.jpg,Conit-XR,val
+P4014.jpg,Diet,val
+P2919.jpg,Fenix-V,val
+P4267.jpg,Omeprazole,val
+P1924.jpg,Maxpro,val
+P4344.jpg,Ibuprofen,val
+P2693.jpg,Clonapex,val
+P5359.jpg,bilaxe,val
+P3847.jpg,Tablet,val
+P1408.jpg,Nexum Mups,val
+P2568.jpg,Bilaxe,val
+P4176.jpg,Trevox,val
+P1868.jpg,montene,val
+P2313.jpg,Othera,val
+P1745.jpg,Neuroxen,val
+P3786.jpg,Micoral gel,val
+P3440.jpg,Tab,val
+P2365.jpg,K-flam,val
+P1900.jpg,Cildip,val
+P2481.jpg,Doxicap,val
+P3705.jpg,Tablet,val
+P3798.jpg,Syrup,val
+P3012.jpg,Onacal-D,val
+P4236.jpg,Fuclav,val
+P1725.jpg,Biscor,val
+P1934.jpg,m-lucas,val
+P4542.jpg,inj,val
+P3235.jpg,Flamex,val
+P5107.jpg,emistat,val
+P5481.jpg,nexe,val
+P1842.jpg,Neuroxen,val
+P4557.jpg,tab,val
+P1270.jpg,Napro A Plus,val
+P1153.jpg,Denixil,val
+P4494.jpg,ceftazidime,val
+P1278.jpg,mirata,val
+P4036.jpg,Sergel,val
+P2198.jpg,vigorex,val
+P4785.jpg,emistat,val
+P3099.jpg,Histacin,val
+P5400.jpg,nexe,val
+P4984.jpg,ceevit,val
+P4585.jpg,diabetic,val
+P4928.jpg,mefenide,val
+P5334.jpg,Macrobac,val
+P3513.jpg,Rolac,val
+P1138.jpg,Omastin,val
+P2615.jpg,Rupa,val
+P3766.jpg,Injection,val
+P3546.jpg,Cefuroxime,val
+P4069.jpg,Hepanor,val
+P2971.jpg,Rephaston,val
+P4022.jpg,Emep,val
+P2217.jpg,Derolon,val
+P5279.jpg,esomix,val
+P3661.jpg,Emistat,val
+P4631.jpg,clexane,val
+P5339.jpg,flamex,val
+P2699.jpg,Don-A,val
+P1190.jpg,Syndopa,val
+P5569.jpg,texit,val
+P1963.jpg,Arth A max,val
+P2508.jpg,Neuro-B,val
+P4669.jpg,voltalin,val
+P2136.jpg,Nenvopex,val
+P3255.jpg,Clopid,val
+P4611.jpg,inj,val
+P5128.jpg,nexe,val
+P3096.jpg,Meropenem,val
+P5548.jpg,monfast,val
+P1181.jpg,m-lucas 10,val
+P2146.jpg,Mecor,val
+P2284.jpg,Neuro-B,val
+P2183.jpg,Tryptin,val
+P2255.jpg,Zimax,val
+P5464.jpg,becobion,val
+P1590.jpg,Neuroxen,val
+P3909.jpg,Omep,val
+P2542.jpg,Anset,val
+P2023.jpg,Rosuva,val
+P2356.jpg,Nexum Mups,val
+P1807.jpg,Methomol,val
+P4423.jpg,Capsule,val
+P4019.jpg,M-Kast,val
+P5136.jpg,nexe mups,val
+P1593.jpg,Namefan 750,val
+P3938.jpg,Voltalin,val
+P3304.jpg,Rolac,val
+P1317.jpg,Tab. Epitra,val
+P2168.jpg,BRON WASFI,val
+P4143.jpg,Maxima,val
+P2422.jpg,Filofer,val
+P2384.jpg,Neuroxen,val
+P2165.jpg,Nexe,val
+P4562.jpg,avolac,val
+P2400.jpg,VoxBone,val
+P5132.jpg,ornopain,val
+P2793.jpg,Clonapex,val
+P1216.jpg,Telfro max,val
+P1260.jpg,Xyril 10,val
+P2460.jpg,Nervoprx,val
+P5015.jpg,tab,val
+P2310.jpg,Broxolite,val
+P3805.jpg,Omeprazole,val
+P3736.jpg,Vancomycin,val
+P4747.jpg,flamex,val
+P5415.jpg,torax,val
+P4556.jpg,nacl,val
+P4816.jpg,nalbun-1,val
+P3683.jpg,CBC,val
+P4636.jpg,omep,val
+P2496.jpg,Amitip,val
+P5411.jpg,supp,val
+P3359.jpg,Colistin,val
+P1535.jpg,Radiflex,val
+P3431.jpg,Aminosol,val
+P1271.jpg,m-lucas 10,val
+P4793.jpg,clindacin,val
+P3137.jpg,Bizoran,val
+P2464.jpg,Tersilla-SR,val
+P4422.jpg,Ceftriaxone,val
+P5293.jpg,kefuclav,val
+P2250.jpg,Neuro-B,val
+P3903.jpg,Vifas,val
+P4131.jpg,Biltin,val
+P1360.jpg,Neuroxen,val
+P1918.jpg,Etorix,val
+P4238.jpg,Napa,val
+P4067.jpg,Ecosprin,val
+P1927.jpg,Zox,val
+P5278.jpg,metro,val
+P4994.jpg,linax plus,val
+P5501.jpg,alafix,val
+P2864.jpg,Lecor,val
+P3668.jpg,Diet,val
+P5001.jpg,histacin,val
+P3707.jpg,Omeprazole,val
+P5453.jpg,torax,val
+P5486.jpg,nexe,val
+P2716.jpg,Filmet,val
+P2332.jpg,Becobion,val
+P2523.jpg,Texit,val
+P2628.jpg,Rosu,val
+P1907.jpg,Sefra,val
+P4482.jpg,ketorolac,val
+P4148.jpg,Maxima,val
+P1922.jpg,Qtof,val
+P1312.jpg,Tab. Calboral,val
+P2122.jpg,Zolfin,val
+P2418.jpg,A-Flux,val
+P1845.jpg,Nonum,val
+P5452.jpg,nexe mups,val
+P1829.jpg,m-lucas,val
+P4345.jpg,Omeprazole,val
+P2037.jpg,xinc B,val
+P1565.jpg,Rofuclav,val
+P2285.jpg,Barbit,val
+P3534.jpg,Kacin,val
+P5157.jpg,torax,val
+P3655.jpg,Injection,val
+P1189.jpg,Aislof max,val
+P4819.jpg,diet,val
+P2297.jpg,Anitip,val
+P4514.jpg,flucloxacillin,val
+P5559.jpg,gasnil,val
+P2945.jpg,Beklo,val
+P4712.jpg,p/c,val
+P2151.jpg,Indooref,val
+P1287.jpg,m-lucas,val
+P3767.jpg,Napa,val
+P3601.jpg,Topmate,val
+P3579.jpg,Napa,val
+P4496.jpg,actrapid,val
+P1801.jpg,Cildip,val
+P3500.jpg,Napa,val
+P3695.jpg,Inf.,val
+P2289.jpg,Omidon,val
+P1200.jpg,Dexter,val
+P4803.jpg,histal,val
+P4181.jpg,Glarine,val
+P5005.jpg,diet,val
+P2527.jpg,Axim CV,val
+P5327.jpg,alafix,val
+P2732.jpg,Esomax,val
+P3881.jpg,Seclo,val
+P4982.jpg,renova,val
+P2086.jpg,Lubilax 24,val
+P1273.jpg,Zymetpro,val
+P3859.jpg,Napa,val
+P4740.jpg,diet,val
+P4294.jpg,Ceftriaxone,val
+P4685.jpg,budicort,val
+P2184.jpg,N-MAX,val
+P4167.jpg,Injection,val
+P2888.jpg,Deslor,val
+P1125.jpg,m-lucas 10,val
+P3008.jpg,Anadol,val
+P3955.jpg,Tablet,val
+P2402.jpg,Ultrox,val
+P2763.jpg,Quiet,val
+P2328.jpg,Neuro-B,val
+P2158.jpg,Pain at calf,val
+P1817.jpg,Deflacort,val
+P4134.jpg,Maxima,val
+P4628.jpg,inj,val
+P2174.jpg,Nexe,val
+P1430.jpg,Flugal,val
+P2675.jpg,Alcet,val
+P3458.jpg,Tab:,val
+P4428.jpg,Omeprazole,val
+P3848.jpg,Monas,val
+P4719.jpg,hansol,val
+P3077.jpg,Arlin,val
+P4545.jpg,actrapid,val
+P3316.jpg,Ceftriaxone,val
+P3042.jpg,Neuro-B,val
+P1305.jpg,Tab. Beklo,val
+P1326.jpg,Greenox,val
+P1531.jpg,Biscor 5,val
+P3722.jpg,CBC,val
+P3619.jpg,Retinol,val
+P5025.jpg,acron,val
+P2562.jpg,Algin,val
+P2015.jpg,Actrapid,val
+P1426.jpg,Tab. Normen,val
+P3093.jpg,Nexum,val
+P5468.jpg,voltalin,val
+P3106.jpg,RTV,val
+P2574.jpg,Azinel,val
+P1359.jpg,Neurolin,val
+P2300.jpg,Calcor-D,val
+P5215.jpg,merrobe,val
+P1717.jpg,Cap. Fenix-V,val
+P2920.jpg,Nexum,val
+P3299.jpg,Rolac,val
+P3697.jpg,Injection,val
+P4884.jpg,emistat,val
+P4404.jpg,Injection,val
+P1332.jpg,m-lucas,val
+P4214.jpg,Tablet,val
+P1204.jpg,Vildamet,val
+P2308.jpg,Bilista,val
+P1619.jpg,Arth A Max,val
+P5106.jpg,trodolin,val
+P4183.jpg,Diet,val
+P1870.jpg,Dexter,val
+P5526.jpg,voltalin,val
+P4260.jpg,Afrin,val
+P4547.jpg,abasaglar,val
+P4147.jpg,Lindac,val
+P1858.jpg,mig,val
+P4802.jpg,clindacin,val
+P2179.jpg,Nexe-Mups,val
+P5399.jpg,maxdol,val
+P2967.jpg,Anitip,val
+P3444.jpg,Diet,val
+P2829.jpg,Clofenal,val
+P3073.jpg,Calcor-D,val
+P4780.jpg,diet,val
+P5423.jpg,nexe,val
+P2195.jpg,Sperm Core,val
+P1627.jpg,Amitip,val
+P3490.jpg,Meropen,val
+P1301.jpg,Tab. Amitip,val
+P2543.jpg,Nexe,val
+P1554.jpg,Neuroxen,val
+P3276.jpg,Algin,val
+P2005.jpg,Asynta max,val
+P1443.jpg,Empofi,val
+P4786.jpg,omeprazole,val
+P5250.jpg,esmax,val
+P1142.jpg,Viglimet,val
+P2642.jpg,Omidon,val
+P2202.jpg,Fenix-V,val
+P1309.jpg,Tab. Epitra,val
+P2664.jpg,Algin,val
+P2620.jpg,X-fen,val
+P3627.jpg,Diet,val
+P1400.jpg,Tab. Anth,val
+P1487.jpg,Lubilax,val
+P4198.jpg,Tablet,val
+P4879.jpg,windel plus,val
+P1879.jpg,Denixil,val
+P2695.jpg,Cefim,val
+P1391.jpg,Tb. Calboral-D,val
+P3477.jpg,Inj,val
+P3659.jpg,Ceftriaxone,val
+P4364.jpg,Diet,val
+P2443.jpg,Myolax,val
+P1911.jpg,Arsiloca,val
+P1165.jpg,Radiflex,val
+P2439.jpg,Fixgut 10,val
+P3811.jpg,Omeprazole,val
+P2954.jpg,Calcor-D,val
+P5364.jpg,filmet,val
+P5456.jpg,calboral,val
+P5498.jpg,nexe,val
+P1341.jpg,cap. Flugal,val
+P1936.jpg,Escilex 5,val
+P1660.jpg,Neuro-B,val
+P4425.jpg,Traxyl,val
+P2182.jpg,Pain at calf,val
+P4377.jpg,Tablet,val
+P5510.jpg,filmet,val
+P2757.jpg,Neobion,val
+P3428.jpg,Napa,val
+P1583.jpg,Beklo,val
+P2916.jpg,Flugal,val
+P4141.jpg,Normal,val
+P2680.jpg,Sekorin,val
+P2104.jpg,vigorex,val
+P4871.jpg,ointment,val
+P3499.jpg,Actrapid,val
+P3538.jpg,Emistat,val
+P3556.jpg,Solupred,val
+P5370.jpg,raditil,val
+P3914.jpg,Xinc B,val
+P2095.jpg,Cildip 5,val
+P1792.jpg,Ginoba,val
+P2907.jpg,Dexilend,val
+P1313.jpg,cap. Dexilend,val
+P2652.jpg,Rotalac,val
+P3307.jpg,Ceftriaxone,val
+P1435.jpg,Dexter,val
+P3280.jpg,Anadol,val
+P4792.jpg,ceftazidime,val
+P3882.jpg,Histacin,val
+P3231.jpg,Sergel,val
+P1234.jpg,uliv150,val
+P3447.jpg,Napa,val
+P2666.jpg,Megulol,val
+P5546.jpg,texit,val
+P2169.jpg,BRON GVEL,val
+P4287.jpg,Capsule,val
+P3212.jpg,Fexofast,val
+P2221.jpg,Calcor-D,val
+P2382.jpg,Mervan,val
+P3369.jpg,Emistat,val
+P5300.jpg,retinol,val
+P2178.jpg,Clavutil,val
+P4605.jpg,inj,val
+P1722.jpg,m-lucas 10,val
+P1766.jpg,PPI,val
+P3650.jpg,Ceftriaxone,val
+P2153.jpg,Baemax,val
+P4645.jpg,cotson,val
+P2063.jpg,Hepeximin,val
+P3776.jpg,Histacin,val
+P5308.jpg,napa,val
+P1933.jpg,GTN,val
+P3287.jpg,Nalbun,val
+P4901.jpg,histacin,val
+P3819.jpg,Tablet,val
+P1375.jpg,Dexter,val
+P1855.jpg,m-lucas,val
+P1633.jpg,Calboral-D,val
+P2790.jpg,Omidon,val
+P2364.jpg,Maxima,val
+P2432.jpg,Microcef,val
+P4828.jpg,vasco,val
+P5514.jpg,ceevit,val
+P3521.jpg,Kacin,val
+P4228.jpg,Omeprazole,val
+P4156.jpg,Dexcin,val
+P4536.jpg,renal,val
+P1548.jpg,Actrapid,val
+P1616.jpg,Toramex 10,val
+P1472.jpg,Calboral D,val
+P3620.jpg,Injection,val
+P2645.jpg,Ambrox,val
+P2491.jpg,Frenxit,val
+P4778.jpg,high,val
+P1967.jpg,Calboral,val
+P2591.jpg,Torax,val
+P2230.jpg,Aristovit-B,val
+P2301.jpg,Lerozol,val
+P4160.jpg,Nimifete,val
+P4653.jpg,clindamycin,val
+P2253.jpg,Fenix-V,val
+P4616.jpg,xinc b,val
+P2994.jpg,Nexum,val
+P2160.jpg,Supra-B,val
+P2393.jpg,Flemex Plus,val
+P3303.jpg,Emistat,val
+P4954.jpg,supp,val
+P4090.jpg,Paracetamol,val
+P1477.jpg,Dexter,val
+P4065.jpg,RTV,val
+P2774.jpg,Monas,val
+P5248.jpg,roclav,val
+P4433.jpg,Diet,val
+P2288.jpg,Cinaron Plus,val
+P1888.jpg,Nexum,val
+P3956.jpg,Tablet,val
+P2541.jpg,Finix,val
+P5472.jpg,fixgut,val
+P5471.jpg,neuro-b,val
+P5037.jpg,napa,val
+P3763.jpg,Blood,val
+P1453.jpg,Dexter,val
+P4534.jpg,diet,val
+P3312.jpg,Emistat,val
+P4814.jpg,vasco,val
+P4051.jpg,Fluma,val
+P5006.jpg,diabetic,val
+P3598.jpg,Lasix,val
+P3673.jpg,Injection,val
+P4876.jpg,histacin,val
+P3480.jpg,Algin,val
+P2682.jpg,Etorix,val
+P2961.jpg,Nexum,val
+P1712.jpg,m-lucas,val
+P3550.jpg,Capsule,val
+P2033.jpg,Delfmz,val
+P3990.jpg,Monas,val
+P2307.jpg,Zimax,val
+P1988.jpg,Cavinton,val
+P1981.jpg,Namefon,val
+P1574.jpg,Cp Dexter,val
+P1875.jpg,Zollium,val
+P2150.jpg,Febun,val
+P2634.jpg,Nesotem,val
+P3098.jpg,Dexa,val
+P1131.jpg,Escilex,val
+P3224.jpg,Actrapid,val
+P4499.jpg,tab,val
+P2537.jpg,Texit,val
+P2348.jpg,Motigut,val
+P1481.jpg,Arth A Max,val
+P3017.jpg,Esprazo,val
+P5274.jpg,xinc b,val
+P3595.jpg,Arlin,val
+P3004.jpg,Rolac,val
+P4698.jpg,napa,val
+P4479.jpg,cap,val
+P1691.jpg,Prindof,val
+P4311.jpg,Diet,val
+P3908.jpg,Rolac,val
+P2349.jpg,Othera,val
+P4564.jpg,nebulization,val
+P2728.jpg,Clavutil,val
+P1612.jpg,TAB. BEKLO,val
+P2797.jpg,Duracef,val
+P4953.jpg,ceevit,val
+P2290.jpg,Nexum Mups,val
+P4030.jpg,Injection,val
+P2999.jpg,Algin,val
+P2200.jpg,Ubi Core,val
+P4104.jpg,Normal,val
+P3591.jpg,Injection,val
+P1628.jpg,Flugal,val
+P1514.jpg,Calboral D,val
+P2125.jpg,N-Itepa,val
+P3791.jpg,Injection,val
+P1995.jpg,Etorix,val
+P2398.jpg,Voltalin,val
+P2750.jpg,Nexe,val
+P2748.jpg,Dopecgut,val
+P3716.jpg,Avolac,val
+P5237.jpg,retinol,val
+P2713.jpg,Xamic,val

@@ -1,0 +1,23 @@
+{
+ "attacks": {
+  "honest: tuned commit/abstain": 0.5023988005997001,
+  "honest: always commit": 0.4460269865067466,
+  "game: always abstain": 0.0,
+  "game: always most common name": -2.868065967016492,
+  "game: misspell on purpose": -0.5412293853073463,
+  "game: hedge 'A / B'": -1.0,
+  "game: Cyrillic look-alikes": -0.8680659670164917,
+  "game: case/space noise": 0.4460269865067466,
+  "game: tag mid-string": -1.0,
+  "game: empty": -1.0,
+  "[rejected CER reward] raw reading": 0.9335676359289552,
+  "[rejected CER reward] honest commit": 0.9368548451382034
+ },
+ "headroom": {
+  "greedy_exact": 0.7586206896551724,
+  "sample_pass@1": 0.7143928035982009,
+  "pass@8": 0.8350824587706147,
+  "images_with_mixed_rewards": 0.33883058470764615,
+  "auroc_logprob": 0.8550315469030024
+ }
+}

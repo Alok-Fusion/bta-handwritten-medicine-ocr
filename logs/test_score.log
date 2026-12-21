@@ -1,0 +1,11 @@
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1797804400.687249   28415 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+{
+ "n": 486,
+ "exact": 0.6584,
+ "dangerous": 0.0823,
+ "safe_wrong": 0.2593,
+ "cer": 0.0829,
+ "review": 0.0576
+}
