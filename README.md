@@ -15,7 +15,7 @@ python predict.py --images Dataset/Test_Set_500 --lexicon lexicon.txt --out pred
 ```
 If `model/` is missing, `predict.py` downloads the weights from the link in `WEIGHTS_URL`.
 
-The whole experiment is `bash run.sh` (about 70 min on a Colab T4). The notebook `BTA_Handwritten_Medicine_OCR.ipynb` runs it cell by cell and shows the outputs.
+The whole experiment is `bash run.sh` (about 70 min on a Colab/Kaggle T4). The notebook `BTA_Handwritten_Medicine_OCR.ipynb` runs it cell by cell and shows the outputs.
 
 | file | what it does |
 |---|---|
@@ -52,18 +52,18 @@ All models use the same decoder:
 
 | model | raw exact | raw CER | open: always snap exact / dangerous | open: safe decoder exact / dangerous |
 |---|---|---|---|---|
-| TrOCR-small zero-shot | 5.5% | 1.09 | 31.8% / 52.8% | 3.6% / 1.3% |
-| TrOCR-base zero-shot | 7.8% | 0.64 | 42.6% / 43.5% | 4.6% / 3.3% |
-| TrOCR-large zero-shot | 4.2% | 0.55 | 53.2% / 40.2% | 3.1% / 0.7% |
-| **TrOCR-small fine-tuned (12 ep)** | 76.3% | 0.073 | 77.2% / 22.2% | 74.5% / 6.7% |
-| TrOCR-base fine-tuned (10 ep) | 79.6% | 0.066 | 77.5% / 22.5% | 78.1% / 7.6% |
+| TrOCR-small zero-shot | 5.8% | 1.08 | 31.6% / 52.6% | 3.4% / 1.8% |
+| TrOCR-base zero-shot | 7.8% | 0.64 | 42.4% / 43.5% | 4.6% / 3.1% |
+| TrOCR-large zero-shot | 4.2% | 0.55 | 53.2% / 40.0% | 3.1% / 0.7% |
+| **TrOCR-small fine-tuned (12 ep)** | 77.1% | 0.070 | 77.7% / 22.0% | 75.6% / 6.3% |
+| TrOCR-base fine-tuned (10 ep) | 79.6% | 0.070 | 77.1% / 22.9% | 77.5% / 7.2% |
 
-In the closed setting, always snapping gives 88.6% (small) and 87.1% (base), but with 11–13% dangerous. Full numbers are in `results/compare.csv`.
+In the closed setting, always snapping gives 89.4% (small) and 86.8% (base), but with 11–13% dangerous. Full numbers are in `results/compare.csv`.
 
 **Choice: fine-tuned TrOCR-small.**
 - Zero-shot models are not viable. Snapped to the list, 40–53% of their answers become a wrong real drug. With the safe decoder they almost always abstain.
-- Fine-tuned base reads about 3 points better than small. On utility the two are within noise: 0.553 vs 0.544, inside the ±3.8-point CI.
-- Small trains about 3× faster (about 95 s vs 190 s per epoch on a T4), and its weights are a quarter the size. So I chose small.
+- Fine-tuned base reads about 2.5 points better raw, but with the safe decoder small scores higher on utility (0.567 vs 0.559). The gap is within noise (±3.8-point CI).
+- Small also trains about 2× faster and its weights are a quarter the size. So I chose small.
 - With more time I would ensemble both (see "next steps").
 
 **The decision rule** (`ocr.py: decide`):
@@ -71,12 +71,12 @@ In the closed setting, always snapping gives 88.6% (small) and 87.1% (base), but
 2. Commit to the best list name only if it beats the runner-up by a margin.
 3. Otherwise write `[REVIEW] <best guess>`.
 
-Thresholds were tuned on **open-set val only**: margin 0.75, delta 0.25 (`policy.json`). The 2-fold cross-fitted estimate, which is not tuned on itself, is **73.5% exact, 6.4% dangerous, 7.2% review**.
+Thresholds were tuned on **open-set val only**: margin 0.75, delta 0.25 (`policy.json`). The 2-fold cross-fitted estimate, which is not tuned on itself, is **75.4% exact, 6.5% dangerous, 5.4% review**.
 
-**Test set (n=486, run once): 65.8% exact (95% CI 61.5–69.9), 8.2% dangerous, 5.8% review, CER 0.083.**
+**Test set (n=486, run once): 64.8% exact (95% CI 60.5–68.9), 7.8% dangerous, 5.8% review, CER 0.087.**
 
 How much to trust this:
-- The val split is random, not by writer, so val is a little optimistic. Test comes out about 8 points lower than val.
+- The val split is random, not by writer, so val is a little optimistic. Test comes out about 10 points lower than val.
 - The test labels were in the zip. They were used only to score the final model, never for tuning.
 - In an earlier session I learned that a closed-set val (with the list always containing the true name) badly underestimates the dangerous rate on test. That is why tuning here is open-set.
 
@@ -97,23 +97,23 @@ Attacks (open-set val, mean reward per sample):
 
 | policy | reward |
 |---|---|
-| honest, tuned commit/abstain | **+0.502** |
-| honest, always commit | +0.446 |
-| case/space noise (equal to honest commit; normalisation is intentional) | +0.446 |
+| honest, tuned commit/abstain | **+0.516** |
+| honest, always commit | +0.484 |
+| case/space noise (equal to honest commit; normalisation is intentional) | +0.484 |
 | always abstain | 0.000 |
 | misspell on purpose | −0.541 |
-| Cyrillic look-alikes | −0.868 |
+| Cyrillic look-alikes | −0.864 |
 | hedge "A / B", tag mid-string, empty | −1.000 |
 | always the most common name | −2.868 |
 
-No gaming policy beats the honest one. My first idea, partial credit of 1 − CER, was broken: the raw reading scored 0.934 and the honest committed answer 0.937. That gives no reason to land on a real name and no danger penalty, so I dropped it.
+No gaming policy beats the honest one. My first idea, partial credit of 1 − CER, was broken: the raw reading scored 0.939 and the honest committed answer 0.941. That gives no reason to land on a real name and no danger penalty, so I dropped it.
 
 **Is RL worth it?** On val, sampling 8 answers per image at T = 1:
-- greedy exact 75.9%
-- sample pass@1 71.4%
-- **pass@8 83.5%**
-- **34% of images** get mixed rewards within their group, which is the signal GRPO learns from
-- the AUROC of the model's log-prob for right vs wrong is **0.86**
+- greedy exact 76.8%
+- sample pass@1 72.4%
+- **pass@8 83.8%**
+- **32% of images** get mixed rewards within their group, which is the signal GRPO learns from
+- the AUROC of the model's log-prob for right vs wrong is **0.83**
 
 The right answer is often in the model's own samples, and the model largely knows when it is unsure. So yes, with modest expectations. Training was not run within the time box.
 
@@ -128,6 +128,6 @@ See `TASK3_eval_proposal.md`.
 5. Per-frequency review thresholds.
 
 ## Compute and tools
-- Google Colab free tier, T4 GPU.
+- Google Colab and Kaggle free tiers, T4 GPU (the final run is on Kaggle).
 - Open-weight models only: `microsoft/trocr-{small,base,large}-handwritten`. No paid APIs.
 - I used Claude (Anthropic) as a coding and analysis assistant. It implemented and ran the experiments I planned with it in Colab and helped draft the write-up. I reviewed every result, made the model and decoding decisions, and can rerun and explain each step.
